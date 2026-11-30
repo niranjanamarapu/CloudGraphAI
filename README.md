@@ -381,7 +381,7 @@ The structure above highlights the principal files and directories. Additional d
 
 ```bash
 git lfs install
-git clone <repository-url>
+git clone https://github.com/niranjanamarapu/CloudGraphAI.git
 cd CloudGraphAI
 git lfs pull
 ```
