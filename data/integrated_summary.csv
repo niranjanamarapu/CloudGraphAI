@@ -1,0 +1,2 @@
+scenario_id,hour,root_cause,current_hourly_cost,four_hour_cost_without_action,four_hour_cost_with_action,potential_savings,recovery_rate,recommendation
+16,4,Database,13.11,66.1964244228663,45.53041802599304,20.666006396873257,0.8,Investigate slow queries and retry loops.

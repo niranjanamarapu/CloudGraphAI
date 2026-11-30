@@ -1,0 +1,43 @@
+
+# Python virtual environment
+venv/
+.venv/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# IDE settings
+.vscode/
+.idea/
+
+# Backup files
+app_backup.py
+app_v3_final_backup.py
+*_backup.py
+*.bak
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Sensitive information
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+*.pem
+*.key
+
+# Temporary files
+*.tmp
+*.log
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Duplicate initial experiment results
+experiments/initial_results/

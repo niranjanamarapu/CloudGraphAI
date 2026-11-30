@@ -1,0 +1,2 @@
+model,accuracy,precision,recall,f1_score,average_precision,actual_cascade_risks,suppressed_risks,suppression_rate
+Anomaly Detector V3 Independent,0.9883636363636363,0.9130228136882129,0.8537777777777777,0.8824069820854387,0.946980069453901,773,58,0.07503234152652005

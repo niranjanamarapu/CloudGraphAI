@@ -1,0 +1,2 @@
+evaluated_snapshots,top1_accuracy,top2_accuracy,missed_detections,normal_false_alarm_rate,excluded_fault_snapshots,severity_threshold
+406,0.8201970443349754,0.8472906403940886,57,0.1536756557074252,187,1.5

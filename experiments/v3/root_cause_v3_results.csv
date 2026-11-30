@@ -1,0 +1,2 @@
+evaluation,precision,recall,f1_score,average_precision,top1_accuracy,top2_accuracy,overall_snapshot_accuracy,no_root_false_alarm_rate,active_root_snapshots
+validation,0.8431372549019608,0.9124668435013262,0.8764331210191083,0.9437203988582394,0.9124668435013262,0.9124668435013262,0.9718181818181818,0.020526855969893943,377

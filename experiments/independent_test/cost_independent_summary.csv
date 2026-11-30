@@ -1,0 +1,2 @@
+model,evaluation,mae,rmse,r2_score,baseline_mae,baseline_rmse,baseline_r2,mae_improvement_percent
+Random Forest V2,independent_test,0.21691162113956902,0.3237193813836144,0.8274920422209446,0.2502669318181818,0.3767353318010838,0.7663614865434399,13.32789371583671

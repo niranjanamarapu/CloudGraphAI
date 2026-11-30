@@ -1,0 +1,2 @@
+actual_cascade_cases,detected_cascade_cases,missed_cascade_cases,false_warnings,exact_timing_accuracy,within_one_hour_accuracy,detected_case_timing_mae
+773,517,256,213,0.18758085381630013,0.5601552393272963,0.8839458413926499

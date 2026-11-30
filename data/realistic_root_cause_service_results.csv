@@ -1,0 +1,6 @@
+actual_root,total_cases,correct_predictions,accuracy
+API_Gateway,97,82,84.5360824742268
+Application_Server,88,83,94.31818181818183
+Cache,79,55,69.62025316455697
+Database,78,72,92.3076923076923
+Storage,64,41,64.0625

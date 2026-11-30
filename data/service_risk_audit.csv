@@ -1,0 +1,6 @@
+service,future_cascade_risk,future_root_risk,future_true_cascade_risk
+API_Gateway,96,16,80
+Application_Server,101,28,73
+Cache,28,28,0
+Database,40,40,0
+Storage,23,23,0

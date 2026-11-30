@@ -1,0 +1,2 @@
+test_scenarios,test_observations,root_cause_accuracy,normal_snapshot_false_alarm_rate,exact_timing_accuracy,within_one_hour_accuracy,timing_mae,cost_mae,recovery_rate
+75,16500,0.8201970443349754,0.1536756557074252,0.15272727272727274,0.3709090909090909,1.0148148148148148,0.21699064381802896,0.8

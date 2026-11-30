@@ -1,0 +1,2 @@
+model,accuracy,precision,recall,f1_score,average_precision
+Optimized Random Forest,0.966893039049236,0.5449101796407185,0.3159722222222222,0.4,0.24458208535177875

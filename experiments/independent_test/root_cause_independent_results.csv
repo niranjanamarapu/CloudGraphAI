@@ -1,0 +1,2 @@
+model,evaluation,top1_accuracy,top2_accuracy,no_root_false_alarm_rate,fault_snapshots,normal_snapshots,multiple_root_snapshots
+Root Cause V3,independent_test,0.8402527075812274,0.842057761732852,0.02457098283931357,1108,7692,0

@@ -1,0 +1,2 @@
+model,evaluation,accuracy,precision,recall,f1_score,average_precision,threshold
+GNN V2,validation,0.9916349809885932,0.7355371900826446,0.7235772357723578,0.7295081967213115,0.6852793089452216,0.98

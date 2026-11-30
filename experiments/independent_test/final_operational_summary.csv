@@ -1,0 +1,2 @@
+independent_scenarios,independent_records,root_cause_accuracy,root_false_alarm_rate,cost_mae,baseline_cost_mae,cost_mae_improvement_percent,actual_cascade_cases,detected_cascade_cases,missed_cascade_cases,false_warnings,exact_timing_accuracy,within_one_hour_accuracy,detected_case_timing_mae
+200,44000,0.8402527075812274,0.02457098283931357,0.21691162113956902,0.2502669318181818,13.32789371583671,773,517,256,213,0.18758085381630013,0.5601552393272963,0.8839458413926499
