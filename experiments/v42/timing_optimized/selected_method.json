@@ -1,0 +1,7 @@
+{
+    "method": "probability_mean",
+    "mae_hours": 0.8690724724127646,
+    "exact_accuracy": 0.284521324187295,
+    "within_one_hour": 0.8464062033999403,
+    "mae_improvement_pct": 10.200308166409863
+}

@@ -1,0 +1,20 @@
+{
+  "seed": 42,
+  "scenarios": 2000,
+  "hours": 72,
+  "horizon": 4,
+  "counts": {
+    "service observations": 720000,
+    "cascade observations": 17237,
+    "future positive observations": 18722,
+    "CORRUPTED_PAYLOAD": 8341,
+    "HIGH_LATENCY": 7558,
+    "REQUEST_OVERLOAD": 7496,
+    "SERVICE_FAILURE": 7865,
+    "STALE_DATA": 6883,
+    "RESOURCE_EXHAUSTION": 7658,
+    "payloads": 1439440,
+    "unsafe payloads": 295728,
+    "post-recovery unsafe payloads": 8470
+  }
+}

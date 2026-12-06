@@ -1,0 +1,2 @@
+test_scenarios,total_payloads,ai_availability_pct,total_warnings,unsafe_warned,safe_warned,unsafe_missed,warning_precision_pct,warning_coverage_pct,warning_f1_pct,safe_warning_rate_pct,post_recovery_unsafe_total,post_recovery_unsafe_warned,post_recovery_warning_coverage_pct,mean_advance_warning_hours
+300,215669,87.34356815304935,14260,5240,9020,39201,36.74614305750351,11.790913795819176,17.85318819100186,5.267830027799191,1285,1062,82.64591439688716,1.8307251908396946

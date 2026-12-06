@@ -1,0 +1,7 @@
+defect,calibrated_threshold
+corrupted_payload,0.7955635190010071
+high_latency,0.6533409953117371
+request_overload,0.6872467994689941
+service_failure,0.8149144053459167
+stale_data,0.7503653764724731
+resource_exhaustion,0.7341992855072021

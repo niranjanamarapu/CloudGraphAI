@@ -1,0 +1,17 @@
+{
+    "total_payloads": 216031,
+    "ai_coverage_pct": 87.47772310455444,
+    "total_future_warnings": 2623,
+    "unsafe_payloads_warned": 659,
+    "safe_payloads_warned": 1964,
+    "unsafe_payloads_not_warned": 43508,
+    "safe_payloads_not_warned": 169900,
+    "warning_precision_pct": 25.123903926801372,
+    "unsafe_warning_coverage_pct": 1.4920642108361446,
+    "covered_unsafe_warning_pct": 1.6997678617487748,
+    "safe_warning_rate_pct": 1.1427640459898525,
+    "post_recovery_unsafe_total": 1238,
+    "post_recovery_unsafe_warned": 85,
+    "post_recovery_warning_coverage_pct": 6.8659127625201934,
+    "mean_advance_warning_hours": 2.050075872534143
+}

@@ -1,0 +1,41 @@
+{
+    "model": "RandomForestClassifier",
+    "input_features": 83,
+    "training_samples": 16025,
+    "validation_samples": 3353,
+    "exact_accuracy": 0.33641515061139277,
+    "within_one_hour": 0.6960930509991052,
+    "mae_hours": 1.0659111243662391,
+    "baseline_hour": 2,
+    "baseline_mae": 0.9677900387712496,
+    "baseline_exact_accuracy": 0.2615568147927229,
+    "baseline_within_one_hour": 0.7706531464360274,
+    "mae_improvement_pct": -10.138674884437595,
+    "window": 6,
+    "services": [
+        "Database",
+        "Cache",
+        "Storage",
+        "Application_Server",
+        "API_Gateway"
+    ],
+    "defects": [
+        "corrupted_payload",
+        "high_latency",
+        "request_overload",
+        "service_failure",
+        "stale_data",
+        "resource_exhaustion"
+    ],
+    "raw_features": [
+        "cpu_usage",
+        "requests",
+        "latency_ms",
+        "error_rate",
+        "available",
+        "payload_validity",
+        "payload_age_hours",
+        "cost_usd"
+    ],
+    "test_accessed": false
+}

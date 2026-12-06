@@ -1,2 +1,5 @@
 data/realistic_cost_model.pkl filter=lfs diff=lfs merge=lfs -text
 experiments/v3_frozen/realistic_cost_model.pkl filter=lfs diff=lfs merge=lfs -text
+data/v42/guard_payload_events.csv filter=lfs diff=lfs merge=lfs -text
+data/v42/guard_service_metrics.csv filter=lfs diff=lfs merge=lfs -text
+data/v42/temporal_enhanced/train.npz filter=lfs diff=lfs merge=lfs -text

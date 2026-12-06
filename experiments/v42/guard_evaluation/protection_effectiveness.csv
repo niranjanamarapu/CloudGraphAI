@@ -1,0 +1,3 @@
+policy,total_payloads,unsafe_payloads,unsafe_intercepted,unsafe_allowed,safe_intercepted,safe_allowed,unsafe_interception_pct,intervention_precision_pct,safe_intervention_pct,safe_quarantine_pct,safe_block_pct,post_recovery_unsafe_total,post_recovery_unsafe_intercepted,post_recovery_interception_pct
+Rule-based,216031,44167,44167,0,0,171864,100.0,100.0,0.0,0.0,0.0,1238,1238,100.0
+Predictive selective guard,216031,44167,44167,0,1366,170498,100.0,96.99997803790657,0.7948145044919238,0.7948145044919238,0.0,1238,1238,100.0

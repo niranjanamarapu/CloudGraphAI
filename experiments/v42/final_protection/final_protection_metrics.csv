@@ -1,0 +1,2 @@
+total_payloads,unsafe_payloads,unsafe_intercepted,unsafe_allowed,safe_intercepted,safe_allowed,unsafe_interception_pct,intervention_precision_pct,safe_intervention_pct,post_recovery_unsafe_total,post_recovery_unsafe_intercepted,post_recovery_interception_pct
+215669,44441,44441,0,0,171228,100.0,100.0,0.0,1285,1285,100.0

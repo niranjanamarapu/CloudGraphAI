@@ -1,0 +1,7 @@
+defect,future_positive_count,current_local_signal,current_upstream_signal,no_matching_current_signal,no_matching_signal_pct
+corrupted_payload,602,0,444,158,26.245847176079735
+high_latency,528,0,399,129,24.431818181818183
+request_overload,531,0,388,143,26.930320150659135
+service_failure,652,0,492,160,24.539877300613497
+stale_data,492,0,381,111,22.5609756097561
+resource_exhaustion,548,0,424,124,22.62773722627737

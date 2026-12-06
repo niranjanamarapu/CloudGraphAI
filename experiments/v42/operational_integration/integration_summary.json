@@ -1,0 +1,16 @@
+{
+    "version": "4.2",
+    "environment": "Synthetic held-out test replay",
+    "test_scenarios": 300,
+    "service_observations": 94500,
+    "integrated_service_rows": 105300,
+    "total_payloads": 215669,
+    "allowed_payloads": 171228,
+    "blocked_payloads": 44127,
+    "quarantined_payloads": 314,
+    "early_warnings": 14260,
+    "timing_mode": "Evaluation only",
+    "model_retraining": false,
+    "threshold_optimization": false,
+    "original_decisions_modified": false
+}

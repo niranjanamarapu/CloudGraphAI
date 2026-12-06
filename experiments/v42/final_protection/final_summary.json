@@ -1,0 +1,33 @@
+{
+    "warning": {
+        "test_scenarios": 300,
+        "total_payloads": 215669,
+        "ai_availability_pct": 87.34356815304935,
+        "total_warnings": 14260,
+        "unsafe_warned": 5240,
+        "safe_warned": 9020,
+        "unsafe_missed": 39201,
+        "warning_precision_pct": 36.74614305750351,
+        "warning_coverage_pct": 11.790913795819176,
+        "warning_f1_pct": 17.85318819100186,
+        "safe_warning_rate_pct": 5.267830027799191,
+        "post_recovery_unsafe_total": 1285,
+        "post_recovery_unsafe_warned": 1062,
+        "post_recovery_warning_coverage_pct": 82.64591439688716,
+        "mean_advance_warning_hours": 1.8307251908396946
+    },
+    "protection": {
+        "total_payloads": 215669,
+        "unsafe_payloads": 44441,
+        "unsafe_intercepted": 44441,
+        "unsafe_allowed": 0,
+        "safe_intercepted": 0,
+        "safe_allowed": 171228,
+        "unsafe_interception_pct": 100.0,
+        "intervention_precision_pct": 100.0,
+        "safe_intervention_pct": 0.0,
+        "post_recovery_unsafe_total": 1285,
+        "post_recovery_unsafe_intercepted": 1285,
+        "post_recovery_interception_pct": 100.0
+    }
+}
