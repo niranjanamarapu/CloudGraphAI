@@ -1204,6 +1204,5 @@ not live model predictions.
 
 ### 7. Independent Model Performance
 
-![Model Performance](screenshots_v43/model_perfomance%281%29.png)
-
+![Model Performance](screenshots_v43/model_perfomance.png)
 ---
