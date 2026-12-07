@@ -1,13 +1,14 @@
-# CloudGraph AI — V4.2
+# CloudGraph AI
 
-### Dependency-Aware Defect Prediction, Early Warning and Selective Payload Protection Using Graph Neural Networks and Machine Learning
+### Dynamic Cloud Defect Detection and Predictive Cascade Intelligence Using Graph Neural Networks
 
+**Latest Version: V4.3**
 ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
 ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?logo=pytorch&logoColor=white)
 ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?logo=streamlit&logoColor=white)
 ![Machine Learning](https://img.shields.io/badge/Machine-Learning-blue)
 ![Architecture](https://img.shields.io/badge/Architecture-GATv2%20%2B%20GRU-purple)
-![Version](https://img.shields.io/badge/Version-4.2-green)
+![Version](https://img.shields.io/badge/Version-4.3-green)
 ![Status](https://img.shields.io/badge/Status-Research_Prototype-orange)
 
 ---
@@ -1105,3 +1106,101 @@ CloudGraph AI | GATv2 | GRU | Graph Neural Networks | Machine Learning | Cloud I
 ### 7. Model Performance
 
 ![Model Performance](screenshots_v42/model_perfomance.png)
+
+---
+---
+
+# CloudGraph AI V4.3
+
+## Dynamic Cloud Defect Prediction and Cascade Intelligence
+
+CloudGraph AI V4.3 extends the previous fixed-architecture
+framework into a variable-size, topology-aware cloud
+intelligence research system.
+
+The framework uses Graph Attention Networks (GATv2)
+and Gated Recurrent Units (GRU) to detect current
+service defects and predict future cascading failures
+across interconnected cloud services.
+
+## 1. Major Improvements over V4.2
+
+| Feature | V4.2 | V4.3 |
+|---|---|---|
+| Cloud architecture | Fixed | Variable-size |
+| Number of services | 5 | 5–100 |
+| Unique graph sizes | 1 | 96 |
+| Topology families | 1 | 5 |
+| Architectural ablation | Not available | Four models |
+| Unseen topology evaluation | Not evaluated | Evaluated |
+| Unseen service counts | Not evaluated | Evaluated |
+| Scalability analysis | Limited | Size-wise evaluation |
+
+## 2. Research Objectives
+
+- Establish the contribution of graph-based learning
+  through architectural ablation.
+- Remove the fixed five-service architecture limitation.
+- Support heterogeneous cloud dependency topologies.
+- Evaluate generalization to unseen architectures.
+- Measure computational scalability.
+- Predict cascading defects using historical telemetry
+  and service dependency relationships.
+
+## 3. System Architecture
+
+```mermaid
+flowchart TD
+    A[Dynamic Cloud Scenario Generation] --> B[Variable-Size Dependency Graphs]
+    A --> C[Synthetic Operational Telemetry]
+    B --> D[Graph and Temporal Dataset]
+    C --> D
+    D --> E[Feature Preprocessing]
+    E --> F[GATv2 Spatial Learning]
+    F --> G[GRU Temporal Learning]
+    G --> H[Current Defect Detection]
+    G --> I[Future Cascade Prediction]
+    H --> J[Independent Evaluation]
+    I --> J
+    J --> K[Cloud Intelligence Dashboard]
+
+## CloudGraph AI V4.3 — Dashboard Screenshots
+
+### 1. Dynamic Cloud Intelligence
+
+![Cloud Intelligence](screenshots_v43/cloud_graph_ai_V4.3.png)
+
+### 2. GNN Ablation Study
+
+![GNN Analysis](screenshots_v43/gnn_analysis_pt1.png)
+
+![Model Complexity](screenshots_v43/gnn_ablation_pt2.png)
+
+### 3. Dynamic Dependency Graph
+
+![Graph Configuration](screenshots_v43/dependancy_pt1.png)
+
+![Dynamic Dependency Graph](screenshots_v43/dependancy_graph.png)
+
+![Service Status](screenshots_v43/dependancy_pt2.png)
+
+Note: Graph colors represent synthetic ground-truth labels,
+not live model predictions.
+
+### 4. Multiple Topology Evaluation
+
+![Topology Analysis](screenshots_v43/topology_analysis.png)
+
+### 5. Scalability Analysis
+
+![Scalability Analysis](screenshots_v43/scalability_analysis_pt1.png)
+
+### 6. Unseen Architecture Generalization
+
+![Generalization](screenshots_v43/generalization.png)
+
+### 7. Independent Model Performance
+
+![Model Performance](screenshots_v43/model_perfomance%281%29.png)
+
+---

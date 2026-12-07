@@ -1,0 +1,31 @@
+{
+  "window": 6,
+  "horizon": 4,
+  "hours": 48,
+  "input_dim": 16,
+  "defects": [
+    "CORRUPTED_PAYLOAD",
+    "HIGH_LATENCY",
+    "REQUEST_OVERLOAD",
+    "SERVICE_FAILURE",
+    "STALE_DATA",
+    "RESOURCE_EXHAUSTION"
+  ],
+  "service_types": [
+    "Database",
+    "Cache",
+    "Storage",
+    "Application_Server",
+    "API_Gateway",
+    "Message_Queue",
+    "Authentication",
+    "Worker"
+  ],
+  "min_services": 5,
+  "max_services": 100,
+  "splits": {
+    "train": 300,
+    "validation": 80,
+    "test": 100
+  }
+}

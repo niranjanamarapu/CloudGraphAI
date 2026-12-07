@@ -1,0 +1,21 @@
+{
+  "group": "ALL_TEST",
+  "scenarios": 100,
+  "graphs": 3900,
+  "service_observations": 212706,
+  "current_positive_labels": 15400,
+  "future_positive_labels": 13548,
+  "mean_forward_ms_per_graph": 0.6943166666314937,
+  "current_negative_baseline": 0.9879332780838013,
+  "future_negative_baseline": 0.9893844127655029,
+  "current_accuracy": 0.9928022716801594,
+  "current_precision": 0.7898676136967427,
+  "current_recall": 0.541032920373933,
+  "current_f1": 0.638588172348466,
+  "current_ap": 0.6632807489521922,
+  "future_accuracy": 0.9892292648068226,
+  "future_precision": 0.5058157704643805,
+  "future_recall": 0.4063093814749532,
+  "future_f1": 0.44501453332318697,
+  "future_ap": 0.3846137237636134
+}

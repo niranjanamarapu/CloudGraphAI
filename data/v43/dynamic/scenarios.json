@@ -1,0 +1,4322 @@
+[
+  {
+    "scenario_id": 0,
+    "split": "train",
+    "services": 15,
+    "edges": 14,
+    "topology": "chain",
+    "current_positives": 28,
+    "future_positives": 19
+  },
+  {
+    "scenario_id": 1,
+    "split": "train",
+    "services": 86,
+    "edges": 85,
+    "topology": "star",
+    "current_positives": 113,
+    "future_positives": 34
+  },
+  {
+    "scenario_id": 2,
+    "split": "train",
+    "services": 52,
+    "edges": 51,
+    "topology": "tree",
+    "current_positives": 72,
+    "future_positives": 28
+  },
+  {
+    "scenario_id": 3,
+    "split": "train",
+    "services": 76,
+    "edges": 148,
+    "topology": "random",
+    "current_positives": 213,
+    "future_positives": 195
+  },
+  {
+    "scenario_id": 4,
+    "split": "train",
+    "services": 84,
+    "edges": 83,
+    "topology": "chain",
+    "current_positives": 107,
+    "future_positives": 68
+  },
+  {
+    "scenario_id": 5,
+    "split": "train",
+    "services": 83,
+    "edges": 82,
+    "topology": "star",
+    "current_positives": 0,
+    "future_positives": 0
+  },
+  {
+    "scenario_id": 6,
+    "split": "train",
+    "services": 12,
+    "edges": 11,
+    "topology": "tree",
+    "current_positives": 0,
+    "future_positives": 0
+  },
+  {
+    "scenario_id": 7,
+    "split": "train",
+    "services": 26,
+    "edges": 48,
+    "topology": "random",
+    "current_positives": 66,
+    "future_positives": 45
+  },
+  {
+    "scenario_id": 8,
+    "split": "train",
+    "services": 35,
+    "edges": 34,
+    "topology": "chain",
+    "current_positives": 70,
+    "future_positives": 47
+  },
+  {
+    "scenario_id": 9,
+    "split": "train",
+    "services": 63,
+    "edges": 62,
+    "topology": "star",
+    "current_positives": 90,
+    "future_positives": 27
+  },
+  {
+    "scenario_id": 10,
+    "split": "train",
+    "services": 93,
+    "edges": 92,
+    "topology": "tree",
+    "current_positives": 120,
+    "future_positives": 48
+  },
+  {
+    "scenario_id": 11,
+    "split": "train",
+    "services": 81,
+    "edges": 157,
+    "topology": "random",
+    "current_positives": 316,
+    "future_positives": 271
+  },
+  {
+    "scenario_id": 12,
+    "split": "train",
+    "services": 64,
+    "edges": 63,
+    "topology": "chain",
+    "current_positives": 106,
+    "future_positives": 79
+  },
+  {
+    "scenario_id": 13,
+    "split": "train",
+    "services": 20,
+    "edges": 19,
+    "topology": "star",
+    "current_positives": 20,
+    "future_positives": 8
+  },
+  {
+    "scenario_id": 14,
+    "split": "train",
+    "services": 11,
+    "edges": 10,
+    "topology": "tree",
+    "current_positives": 12,
+    "future_positives": 0
+  },
+  {
+    "scenario_id": 15,
+    "split": "train",
+    "services": 6,
+    "edges": 9,
+    "topology": "random",
+    "current_positives": 0,
+    "future_positives": 0
+  },
+  {
+    "scenario_id": 16,
+    "split": "train",
+    "services": 7,
+    "edges": 6,
+    "topology": "chain",
+    "current_positives": 10,
+    "future_positives": 4
+  },
+  {
+    "scenario_id": 17,
+    "split": "train",
+    "services": 67,
+    "edges": 66,
+    "topology": "star",
+    "current_positives": 96,
+    "future_positives": 26
+  },
+  {
+    "scenario_id": 18,
+    "split": "train",
+    "services": 31,
+    "edges": 30,
+    "topology": "tree",
+    "current_positives": 44,
+    "future_positives": 14
+  },
+  {
+    "scenario_id": 19,
+    "split": "train",
+    "services": 9,
+    "edges": 15,
+    "topology": "random",
+    "current_positives": 7,
+    "future_positives": 0
+  },
+  {
+    "scenario_id": 20,
+    "split": "train",
+    "services": 16,
+    "edges": 15,
+    "topology": "chain",
+    "current_positives": 35,
+    "future_positives": 26
+  },
+  {
+    "scenario_id": 21,
+    "split": "train",
+    "services": 89,
+    "edges": 88,
+    "topology": "star",
+    "current_positives": 0,
+    "future_positives": 0
+  },
+  {
+    "scenario_id": 22,
+    "split": "train",
+    "services": 34,
+    "edges": 33,
+    "topology": "tree",
+    "current_positives": 27,
+    "future_positives": 4
+  },
+  {
+    "scenario_id": 23,
+    "split": "train",
+    "services": 71,
+    "edges": 137,
+    "topology": "random",
+    "current_positives": 291,
+    "future_positives": 272
+  },
+  {
+    "scenario_id": 24,
+    "split": "train",
+    "services": 64,
+    "edges": 63,
+    "topology": "chain",
+    "current_positives": 0,
+    "future_positives": 0
+  },
+  {
+    "scenario_id": 25,
+    "split": "train",
+    "services": 10,
+    "edges": 9,
+    "topology": "star",
+    "current_positives": 16,
+    "future_positives": 4
+  },
+  {
+    "scenario_id": 26,
+    "split": "train",
+    "services": 92,
+    "edges": 91,
+    "topology": "tree",
+    "current_positives": 94,
+    "future_positives": 22
+  },
+  {
+    "scenario_id": 27,
+    "split": "train",
+    "services": 73,
+    "edges": 143,
+    "topology": "random",
+    "current_positives": 215,
+    "future_positives": 205
+  },
+  {
+    "scenario_id": 28,
+    "split": "train",
+    "services": 73,
+    "edges": 72,
+    "topology": "chain",
+    "current_positives": 118,
+    "future_positives": 80
+  },
+  {
+    "scenario_id": 29,
+    "split": "train",
+    "services": 27,
+    "edges": 26,
+    "topology": "star",
+    "current_positives": 34,
+    "future_positives": 12
+  },
+  {
+    "scenario_id": 30,
+    "split": "train",
+    "services": 63,
+    "edges": 62,
+    "topology": "tree",
+    "current_positives": 185,
+    "future_positives": 155
+  },
+  {
+    "scenario_id": 31,
+    "split": "train",
+    "services": 42,
+    "edges": 80,
+    "topology": "random",
+    "current_positives": 201,
+    "future_positives": 170
+  },
+  {
+    "scenario_id": 32,
+    "split": "train",
+    "services": 95,
+    "edges": 94,
+    "topology": "chain",
+    "current_positives": 161,
+    "future_positives": 120
+  },
+  {
+    "scenario_id": 33,
+    "split": "train",
+    "services": 28,
+    "edges": 27,
+    "topology": "star",
+    "current_positives": 54,
+    "future_positives": 13
+  },
+  {
+    "scenario_id": 34,
+    "split": "train",
+    "services": 98,
+    "edges": 97,
+    "topology": "tree",
+    "current_positives": 120,
+    "future_positives": 36
+  },
+  {
+    "scenario_id": 35,
+    "split": "train",
+    "services": 69,
+    "edges": 133,
+    "topology": "random",
+    "current_positives": 311,
+    "future_positives": 301
+  },
+  {
+    "scenario_id": 36,
+    "split": "train",
+    "services": 12,
+    "edges": 11,
+    "topology": "chain",
+    "current_positives": 11,
+    "future_positives": 4
+  },
+  {
+    "scenario_id": 37,
+    "split": "train",
+    "services": 82,
+    "edges": 81,
+    "topology": "star",
+    "current_positives": 0,
+    "future_positives": 0
+  },
+  {
+    "scenario_id": 38,
+    "split": "train",
+    "services": 26,
+    "edges": 25,
+    "topology": "tree",
+    "current_positives": 31,
+    "future_positives": 8
+  },
+  {
+    "scenario_id": 39,
+    "split": "train",
+    "services": 50,
+    "edges": 95,
+    "topology": "random",
+    "current_positives": 115,
+    "future_positives": 74
+  },
+  {
+    "scenario_id": 40,
+    "split": "train",
+    "services": 85,
+    "edges": 84,
+    "topology": "chain",
+    "current_positives": 102,
+    "future_positives": 59
+  },
+  {
+    "scenario_id": 41,
+    "split": "train",
+    "services": 76,
+    "edges": 75,
+    "topology": "star",
+    "current_positives": 0,
+    "future_positives": 0
+  },
+  {
+    "scenario_id": 42,
+    "split": "train",
+    "services": 38,
+    "edges": 37,
+    "topology": "tree",
+    "current_positives": 83,
+    "future_positives": 29
+  },
+  {
+    "scenario_id": 43,
+    "split": "train",
+    "services": 49,
+    "edges": 94,
+    "topology": "random",
+    "current_positives": 0,
+    "future_positives": 0
+  },
+  {
+    "scenario_id": 44,
+    "split": "train",
+    "services": 26,
+    "edges": 25,
+    "topology": "chain",
+    "current_positives": 53,
+    "future_positives": 34
+  },
+  {
+    "scenario_id": 45,
+    "split": "train",
+    "services": 92,
+    "edges": 91,
+    "topology": "star",
+    "current_positives": 95,
+    "future_positives": 29
+  },
+  {
+    "scenario_id": 46,
+    "split": "train",
+    "services": 89,
+    "edges": 88,
+    "topology": "tree",
+    "current_positives": 87,
+    "future_positives": 22
+  },
+  {
+    "scenario_id": 47,
+    "split": "train",
+    "services": 18,
+    "edges": 32,
+    "topology": "random",
+    "current_positives": 54,
+    "future_positives": 67
+  },
+  {
+    "scenario_id": 48,
+    "split": "train",
+    "services": 60,
+    "edges": 59,
+    "topology": "chain",
+    "current_positives": 109,
+    "future_positives": 65
+  },
+  {
+    "scenario_id": 49,
+    "split": "train",
+    "services": 54,
+    "edges": 53,
+    "topology": "star",
+    "current_positives": 44,
+    "future_positives": 12
+  },
+  {
+    "scenario_id": 50,
+    "split": "train",
+    "services": 44,
+    "edges": 43,
+    "topology": "tree",
+    "current_positives": 109,
+    "future_positives": 101
+  },
+  {
+    "scenario_id": 51,
+    "split": "train",
+    "services": 26,
+    "edges": 47,
+    "topology": "random",
+    "current_positives": 25,
+    "future_positives": 4
+  },
+  {
+    "scenario_id": 52,
+    "split": "train",
+    "services": 22,
+    "edges": 21,
+    "topology": "chain",
+    "current_positives": 40,
+    "future_positives": 13
+  },
+  {
+    "scenario_id": 53,
+    "split": "train",
+    "services": 35,
+    "edges": 34,
+    "topology": "star",
+    "current_positives": 53,
+    "future_positives": 16
+  },
+  {
+    "scenario_id": 54,
+    "split": "train",
+    "services": 64,
+    "edges": 63,
+    "topology": "tree",
+    "current_positives": 81,
+    "future_positives": 36
+  },
+  {
+    "scenario_id": 55,
+    "split": "train",
+    "services": 85,
+    "edges": 166,
+    "topology": "random",
+    "current_positives": 293,
+    "future_positives": 205
+  },
+  {
+    "scenario_id": 56,
+    "split": "train",
+    "services": 50,
+    "edges": 49,
+    "topology": "chain",
+    "current_positives": 81,
+    "future_positives": 69
+  },
+  {
+    "scenario_id": 57,
+    "split": "train",
+    "services": 32,
+    "edges": 31,
+    "topology": "star",
+    "current_positives": 0,
+    "future_positives": 0
+  },
+  {
+    "scenario_id": 58,
+    "split": "train",
+    "services": 74,
+    "edges": 73,
+    "topology": "tree",
+    "current_positives": 0,
+    "future_positives": 0
+  },
+  {
+    "scenario_id": 59,
+    "split": "train",
+    "services": 50,
+    "edges": 98,
+    "topology": "random",
+    "current_positives": 95,
+    "future_positives": 86
+  },
+  {
+    "scenario_id": 60,
+    "split": "train",
+    "services": 29,
+    "edges": 28,
+    "topology": "chain",
+    "current_positives": 52,
+    "future_positives": 24
+  },
+  {
+    "scenario_id": 61,
+    "split": "train",
+    "services": 54,
+    "edges": 53,
+    "topology": "star",
+    "current_positives": 0,
+    "future_positives": 0
+  },
+  {
+    "scenario_id": 62,
+    "split": "train",
+    "services": 12,
+    "edges": 11,
+    "topology": "tree",
+    "current_positives": 8,
+    "future_positives": 0
+  },
+  {
+    "scenario_id": 63,
+    "split": "train",
+    "services": 10,
+    "edges": 17,
+    "topology": "random",
+    "current_positives": 16,
+    "future_positives": 20
+  },
+  {
+    "scenario_id": 64,
+    "split": "train",
+    "services": 72,
+    "edges": 71,
+    "topology": "chain",
+    "current_positives": 107,
+    "future_positives": 72
+  },
+  {
+    "scenario_id": 65,
+    "split": "train",
+    "services": 47,
+    "edges": 46,
+    "topology": "star",
+    "current_positives": 48,
+    "future_positives": 22
+  },
+  {
+    "scenario_id": 66,
+    "split": "train",
+    "services": 100,
+    "edges": 99,
+    "topology": "tree",
+    "current_positives": 98,
+    "future_positives": 36
+  },
+  {
+    "scenario_id": 67,
+    "split": "train",
+    "services": 31,
+    "edges": 59,
+    "topology": "random",
+    "current_positives": 62,
+    "future_positives": 64
+  },
+  {
+    "scenario_id": 68,
+    "split": "train",
+    "services": 10,
+    "edges": 9,
+    "topology": "chain",
+    "current_positives": 16,
+    "future_positives": 7
+  },
+  {
+    "scenario_id": 69,
+    "split": "train",
+    "services": 56,
+    "edges": 55,
+    "topology": "star",
+    "current_positives": 74,
+    "future_positives": 26
+  },
+  {
+    "scenario_id": 70,
+    "split": "train",
+    "services": 59,
+    "edges": 58,
+    "topology": "tree",
+    "current_positives": 187,
+    "future_positives": 175
+  },
+  {
+    "scenario_id": 71,
+    "split": "train",
+    "services": 49,
+    "edges": 96,
+    "topology": "random",
+    "current_positives": 371,
+    "future_positives": 344
+  },
+  {
+    "scenario_id": 72,
+    "split": "train",
+    "services": 33,
+    "edges": 32,
+    "topology": "chain",
+    "current_positives": 43,
+    "future_positives": 28
+  },
+  {
+    "scenario_id": 73,
+    "split": "train",
+    "services": 56,
+    "edges": 55,
+    "topology": "star",
+    "current_positives": 76,
+    "future_positives": 24
+  },
+  {
+    "scenario_id": 74,
+    "split": "train",
+    "services": 26,
+    "edges": 25,
+    "topology": "tree",
+    "current_positives": 106,
+    "future_positives": 48
+  },
+  {
+    "scenario_id": 75,
+    "split": "train",
+    "services": 78,
+    "edges": 152,
+    "topology": "random",
+    "current_positives": 190,
+    "future_positives": 128
+  },
+  {
+    "scenario_id": 76,
+    "split": "train",
+    "services": 26,
+    "edges": 25,
+    "topology": "chain",
+    "current_positives": 58,
+    "future_positives": 38
+  },
+  {
+    "scenario_id": 77,
+    "split": "train",
+    "services": 35,
+    "edges": 34,
+    "topology": "star",
+    "current_positives": 0,
+    "future_positives": 0
+  },
+  {
+    "scenario_id": 78,
+    "split": "train",
+    "services": 49,
+    "edges": 48,
+    "topology": "tree",
+    "current_positives": 0,
+    "future_positives": 0
+  },
+  {
+    "scenario_id": 79,
+    "split": "train",
+    "services": 63,
+    "edges": 121,
+    "topology": "random",
+    "current_positives": 242,
+    "future_positives": 161
+  },
+  {
+    "scenario_id": 80,
+    "split": "train",
+    "services": 93,
+    "edges": 92,
+    "topology": "chain",
+    "current_positives": 0,
+    "future_positives": 0
+  },
+  {
+    "scenario_id": 81,
+    "split": "train",
+    "services": 31,
+    "edges": 30,
+    "topology": "star",
+    "current_positives": 28,
+    "future_positives": 10
+  },
+  {
+    "scenario_id": 82,
+    "split": "train",
+    "services": 34,
+    "edges": 33,
+    "topology": "tree",
+    "current_positives": 20,
+    "future_positives": 0
+  },
+  {
+    "scenario_id": 83,
+    "split": "train",
+    "services": 21,
+    "edges": 37,
+    "topology": "random",
+    "current_positives": 32,
+    "future_positives": 6
+  },
+  {
+    "scenario_id": 84,
+    "split": "train",
+    "services": 80,
+    "edges": 79,
+    "topology": "chain",
+    "current_positives": 155,
+    "future_positives": 115
+  },
+  {
+    "scenario_id": 85,
+    "split": "train",
+    "services": 24,
+    "edges": 23,
+    "topology": "star",
+    "current_positives": 0,
+    "future_positives": 0
+  },
+  {
+    "scenario_id": 86,
+    "split": "train",
+    "services": 73,
+    "edges": 72,
+    "topology": "tree",
+    "current_positives": 93,
+    "future_positives": 36
+  },
+  {
+    "scenario_id": 87,
+    "split": "train",
+    "services": 11,
+    "edges": 19,
+    "topology": "random",
+    "current_positives": 9,
+    "future_positives": 0
+  },
+  {
+    "scenario_id": 88,
+    "split": "train",
+    "services": 81,
+    "edges": 80,
+    "topology": "chain",
+    "current_positives": 152,
+    "future_positives": 86
+  },
+  {
+    "scenario_id": 89,
+    "split": "train",
+    "services": 47,
+    "edges": 46,
+    "topology": "star",
+    "current_positives": 47,
+    "future_positives": 21
+  },
+  {
+    "scenario_id": 90,
+    "split": "train",
+    "services": 66,
+    "edges": 65,
+    "topology": "tree",
+    "current_positives": 231,
+    "future_positives": 153
+  },
+  {
+    "scenario_id": 91,
+    "split": "train",
+    "services": 84,
+    "edges": 165,
+    "topology": "random",
+    "current_positives": 250,
+    "future_positives": 203
+  },
+  {
+    "scenario_id": 92,
+    "split": "train",
+    "services": 39,
+    "edges": 38,
+    "topology": "chain",
+    "current_positives": 53,
+    "future_positives": 31
+  },
+  {
+    "scenario_id": 93,
+    "split": "train",
+    "services": 10,
+    "edges": 9,
+    "topology": "star",
+    "current_positives": 4,
+    "future_positives": 0
+  },
+  {
+    "scenario_id": 94,
+    "split": "train",
+    "services": 61,
+    "edges": 60,
+    "topology": "tree",
+    "current_positives": 63,
+    "future_positives": 23
+  },
+  {
+    "scenario_id": 95,
+    "split": "train",
+    "services": 53,
+    "edges": 102,
+    "topology": "random",
+    "current_positives": 46,
+    "future_positives": 4
+  },
+  {
+    "scenario_id": 96,
+    "split": "train",
+    "services": 45,
+    "edges": 44,
+    "topology": "chain",
+    "current_positives": 0,
+    "future_positives": 0
+  },
+  {
+    "scenario_id": 97,
+    "split": "train",
+    "services": 12,
+    "edges": 11,
+    "topology": "star",
+    "current_positives": 0,
+    "future_positives": 0
+  },
+  {
+    "scenario_id": 98,
+    "split": "train",
+    "services": 22,
+    "edges": 21,
+    "topology": "tree",
+    "current_positives": 27,
+    "future_positives": 7
+  },
+  {
+    "scenario_id": 99,
+    "split": "train",
+    "services": 69,
+    "edges": 129,
+    "topology": "random",
+    "current_positives": 653,
+    "future_positives": 551
+  },
+  {
+    "scenario_id": 100,
+    "split": "train",
+    "services": 36,
+    "edges": 35,
+    "topology": "chain",
+    "current_positives": 45,
+    "future_positives": 20
+  },
+  {
+    "scenario_id": 101,
+    "split": "train",
+    "services": 27,
+    "edges": 26,
+    "topology": "star",
+    "current_positives": 34,
+    "future_positives": 10
+  },
+  {
+    "scenario_id": 102,
+    "split": "train",
+    "services": 59,
+    "edges": 58,
+    "topology": "tree",
+    "current_positives": 0,
+    "future_positives": 0
+  },
+  {
+    "scenario_id": 103,
+    "split": "train",
+    "services": 16,
+    "edges": 31,
+    "topology": "random",
+    "current_positives": 0,
+    "future_positives": 0
+  },
+  {
+    "scenario_id": 104,
+    "split": "train",
+    "services": 28,
+    "edges": 27,
+    "topology": "chain",
+    "current_positives": 43,
+    "future_positives": 28
+  },
+  {
+    "scenario_id": 105,
+    "split": "train",
+    "services": 11,
+    "edges": 10,
+    "topology": "star",
+    "current_positives": 13,
+    "future_positives": 6
+  },
+  {
+    "scenario_id": 106,
+    "split": "train",
+    "services": 15,
+    "edges": 14,
+    "topology": "tree",
+    "current_positives": 84,
+    "future_positives": 68
+  },
+  {
+    "scenario_id": 107,
+    "split": "train",
+    "services": 17,
+    "edges": 30,
+    "topology": "random",
+    "current_positives": 83,
+    "future_positives": 73
+  },
+  {
+    "scenario_id": 108,
+    "split": "train",
+    "services": 13,
+    "edges": 12,
+    "topology": "chain",
+    "current_positives": 25,
+    "future_positives": 23
+  },
+  {
+    "scenario_id": 109,
+    "split": "train",
+    "services": 33,
+    "edges": 32,
+    "topology": "star",
+    "current_positives": 32,
+    "future_positives": 8
+  },
+  {
+    "scenario_id": 110,
+    "split": "train",
+    "services": 18,
+    "edges": 17,
+    "topology": "tree",
+    "current_positives": 8,
+    "future_positives": 0
+  },
+  {
+    "scenario_id": 111,
+    "split": "train",
+    "services": 45,
+    "edges": 86,
+    "topology": "random",
+    "current_positives": 120,
+    "future_positives": 170
+  },
+  {
+    "scenario_id": 112,
+    "split": "train",
+    "services": 55,
+    "edges": 54,
+    "topology": "chain",
+    "current_positives": 167,
+    "future_positives": 124
+  },
+  {
+    "scenario_id": 113,
+    "split": "train",
+    "services": 32,
+    "edges": 31,
+    "topology": "star",
+    "current_positives": 32,
+    "future_positives": 12
+  },
+  {
+    "scenario_id": 114,
+    "split": "train",
+    "services": 44,
+    "edges": 43,
+    "topology": "tree",
+    "current_positives": 0,
+    "future_positives": 0
+  },
+  {
+    "scenario_id": 115,
+    "split": "train",
+    "services": 54,
+    "edges": 104,
+    "topology": "random",
+    "current_positives": 178,
+    "future_positives": 122
+  },
+  {
+    "scenario_id": 116,
+    "split": "train",
+    "services": 21,
+    "edges": 20,
+    "topology": "chain",
+    "current_positives": 36,
+    "future_positives": 27
+  },
+  {
+    "scenario_id": 117,
+    "split": "train",
+    "services": 71,
+    "edges": 70,
+    "topology": "star",
+    "current_positives": 81,
+    "future_positives": 24
+  },
+  {
+    "scenario_id": 118,
+    "split": "train",
+    "services": 68,
+    "edges": 67,
+    "topology": "tree",
+    "current_positives": 98,
+    "future_positives": 49
+  },
+  {
+    "scenario_id": 119,
+    "split": "train",
+    "services": 14,
+    "edges": 22,
+    "topology": "random",
+    "current_positives": 12,
+    "future_positives": 6
+  },
+  {
+    "scenario_id": 120,
+    "split": "train",
+    "services": 67,
+    "edges": 66,
+    "topology": "chain",
+    "current_positives": 145,
+    "future_positives": 125
+  },
+  {
+    "scenario_id": 121,
+    "split": "train",
+    "services": 42,
+    "edges": 41,
+    "topology": "star",
+    "current_positives": 46,
+    "future_positives": 17
+  },
+  {
+    "scenario_id": 122,
+    "split": "train",
+    "services": 27,
+    "edges": 26,
+    "topology": "tree",
+    "current_positives": 24,
+    "future_positives": 0
+  },
+  {
+    "scenario_id": 123,
+    "split": "train",
+    "services": 56,
+    "edges": 109,
+    "topology": "random",
+    "current_positives": 144,
+    "future_positives": 133
+  },
+  {
+    "scenario_id": 124,
+    "split": "train",
+    "services": 100,
+    "edges": 99,
+    "topology": "chain",
+    "current_positives": 229,
+    "future_positives": 161
+  },
+  {
+    "scenario_id": 125,
+    "split": "train",
+    "services": 50,
+    "edges": 49,
+    "topology": "star",
+    "current_positives": 0,
+    "future_positives": 0
+  },
+  {
+    "scenario_id": 126,
+    "split": "train",
+    "services": 53,
+    "edges": 52,
+    "topology": "tree",
+    "current_positives": 62,
+    "future_positives": 44
+  },
+  {
+    "scenario_id": 127,
+    "split": "train",
+    "services": 97,
+    "edges": 189,
+    "topology": "random",
+    "current_positives": 268,
+    "future_positives": 314
+  },
+  {
+    "scenario_id": 128,
+    "split": "train",
+    "services": 40,
+    "edges": 39,
+    "topology": "chain",
+    "current_positives": 79,
+    "future_positives": 59
+  },
+  {
+    "scenario_id": 129,
+    "split": "train",
+    "services": 76,
+    "edges": 75,
+    "topology": "star",
+    "current_positives": 0,
+    "future_positives": 0
+  },
+  {
+    "scenario_id": 130,
+    "split": "train",
+    "services": 11,
+    "edges": 10,
+    "topology": "tree",
+    "current_positives": 0,
+    "future_positives": 0
+  },
+  {
+    "scenario_id": 131,
+    "split": "train",
+    "services": 37,
+    "edges": 69,
+    "topology": "random",
+    "current_positives": 0,
+    "future_positives": 0
+  },
+  {
+    "scenario_id": 132,
+    "split": "train",
+    "services": 41,
+    "edges": 40,
+    "topology": "chain",
+    "current_positives": 94,
+    "future_positives": 60
+  },
+  {
+    "scenario_id": 133,
+    "split": "train",
+    "services": 16,
+    "edges": 15,
+    "topology": "star",
+    "current_positives": 0,
+    "future_positives": 0
+  },
+  {
+    "scenario_id": 134,
+    "split": "train",
+    "services": 94,
+    "edges": 93,
+    "topology": "tree",
+    "current_positives": 0,
+    "future_positives": 0
+  },
+  {
+    "scenario_id": 135,
+    "split": "train",
+    "services": 92,
+    "edges": 181,
+    "topology": "random",
+    "current_positives": 133,
+    "future_positives": 64
+  },
+  {
+    "scenario_id": 136,
+    "split": "train",
+    "services": 34,
+    "edges": 33,
+    "topology": "chain",
+    "current_positives": 80,
+    "future_positives": 59
+  },
+  {
+    "scenario_id": 137,
+    "split": "train",
+    "services": 31,
+    "edges": 30,
+    "topology": "star",
+    "current_positives": 0,
+    "future_positives": 0
+  },
+  {
+    "scenario_id": 138,
+    "split": "train",
+    "services": 78,
+    "edges": 77,
+    "topology": "tree",
+    "current_positives": 74,
+    "future_positives": 18
+  },
+  {
+    "scenario_id": 139,
+    "split": "train",
+    "services": 68,
+    "edges": 133,
+    "topology": "random",
+    "current_positives": 0,
+    "future_positives": 0
+  },
+  {
+    "scenario_id": 140,
+    "split": "train",
+    "services": 19,
+    "edges": 18,
+    "topology": "chain",
+    "current_positives": 41,
+    "future_positives": 25
+  },
+  {
+    "scenario_id": 141,
+    "split": "train",
+    "services": 5,
+    "edges": 4,
+    "topology": "star",
+    "current_positives": 11,
+    "future_positives": 4
+  },
+  {
+    "scenario_id": 142,
+    "split": "train",
+    "services": 75,
+    "edges": 74,
+    "topology": "tree",
+    "current_positives": 114,
+    "future_positives": 59
+  },
+  {
+    "scenario_id": 143,
+    "split": "train",
+    "services": 14,
+    "edges": 23,
+    "topology": "random",
+    "current_positives": 0,
+    "future_positives": 0
+  },
+  {
+    "scenario_id": 144,
+    "split": "train",
+    "services": 51,
+    "edges": 50,
+    "topology": "chain",
+    "current_positives": 99,
+    "future_positives": 61
+  },
+  {
+    "scenario_id": 145,
+    "split": "train",
+    "services": 58,
+    "edges": 57,
+    "topology": "star",
+    "current_positives": 0,
+    "future_positives": 0
+  },
+  {
+    "scenario_id": 146,
+    "split": "train",
+    "services": 87,
+    "edges": 86,
+    "topology": "tree",
+    "current_positives": 0,
+    "future_positives": 0
+  },
+  {
+    "scenario_id": 147,
+    "split": "train",
+    "services": 86,
+    "edges": 169,
+    "topology": "random",
+    "current_positives": 219,
+    "future_positives": 191
+  },
+  {
+    "scenario_id": 148,
+    "split": "train",
+    "services": 70,
+    "edges": 69,
+    "topology": "chain",
+    "current_positives": 129,
+    "future_positives": 67
+  },
+  {
+    "scenario_id": 149,
+    "split": "train",
+    "services": 97,
+    "edges": 96,
+    "topology": "star",
+    "current_positives": 121,
+    "future_positives": 28
+  },
+  {
+    "scenario_id": 150,
+    "split": "train",
+    "services": 9,
+    "edges": 8,
+    "topology": "tree",
+    "current_positives": 4,
+    "future_positives": 0
+  },
+  {
+    "scenario_id": 151,
+    "split": "train",
+    "services": 22,
+    "edges": 39,
+    "topology": "random",
+    "current_positives": 21,
+    "future_positives": 0
+  },
+  {
+    "scenario_id": 152,
+    "split": "train",
+    "services": 59,
+    "edges": 58,
+    "topology": "chain",
+    "current_positives": 94,
+    "future_positives": 47
+  },
+  {
+    "scenario_id": 153,
+    "split": "train",
+    "services": 15,
+    "edges": 14,
+    "topology": "star",
+    "current_positives": 22,
+    "future_positives": 12
+  },
+  {
+    "scenario_id": 154,
+    "split": "train",
+    "services": 41,
+    "edges": 40,
+    "topology": "tree",
+    "current_positives": 0,
+    "future_positives": 0
+  },
+  {
+    "scenario_id": 155,
+    "split": "train",
+    "services": 9,
+    "edges": 16,
+    "topology": "random",
+    "current_positives": 0,
+    "future_positives": 0
+  },
+  {
+    "scenario_id": 156,
+    "split": "train",
+    "services": 27,
+    "edges": 26,
+    "topology": "chain",
+    "current_positives": 81,
+    "future_positives": 74
+  },
+  {
+    "scenario_id": 157,
+    "split": "train",
+    "services": 18,
+    "edges": 17,
+    "topology": "star",
+    "current_positives": 19,
+    "future_positives": 8
+  },
+  {
+    "scenario_id": 158,
+    "split": "train",
+    "services": 11,
+    "edges": 10,
+    "topology": "tree",
+    "current_positives": 0,
+    "future_positives": 0
+  },
+  {
+    "scenario_id": 159,
+    "split": "train",
+    "services": 39,
+    "edges": 74,
+    "topology": "random",
+    "current_positives": 354,
+    "future_positives": 304
+  },
+  {
+    "scenario_id": 160,
+    "split": "train",
+    "services": 7,
+    "edges": 6,
+    "topology": "chain",
+    "current_positives": 7,
+    "future_positives": 0
+  },
+  {
+    "scenario_id": 161,
+    "split": "train",
+    "services": 17,
+    "edges": 16,
+    "topology": "star",
+    "current_positives": 34,
+    "future_positives": 9
+  },
+  {
+    "scenario_id": 162,
+    "split": "train",
+    "services": 57,
+    "edges": 56,
+    "topology": "tree",
+    "current_positives": 105,
+    "future_positives": 102
+  },
+  {
+    "scenario_id": 163,
+    "split": "train",
+    "services": 88,
+    "edges": 174,
+    "topology": "random",
+    "current_positives": 0,
+    "future_positives": 0
+  },
+  {
+    "scenario_id": 164,
+    "split": "train",
+    "services": 15,
+    "edges": 14,
+    "topology": "chain",
+    "current_positives": 20,
+    "future_positives": 9
+  },
+  {
+    "scenario_id": 165,
+    "split": "train",
+    "services": 67,
+    "edges": 66,
+    "topology": "star",
+    "current_positives": 98,
+    "future_positives": 22
+  },
+  {
+    "scenario_id": 166,
+    "split": "train",
+    "services": 87,
+    "edges": 86,
+    "topology": "tree",
+    "current_positives": 136,
+    "future_positives": 82
+  },
+  {
+    "scenario_id": 167,
+    "split": "train",
+    "services": 75,
+    "edges": 145,
+    "topology": "random",
+    "current_positives": 252,
+    "future_positives": 189
+  },
+  {
+    "scenario_id": 168,
+    "split": "train",
+    "services": 93,
+    "edges": 92,
+    "topology": "chain",
+    "current_positives": 0,
+    "future_positives": 0
+  },
+  {
+    "scenario_id": 169,
+    "split": "train",
+    "services": 36,
+    "edges": 35,
+    "topology": "star",
+    "current_positives": 45,
+    "future_positives": 20
+  },
+  {
+    "scenario_id": 170,
+    "split": "train",
+    "services": 41,
+    "edges": 40,
+    "topology": "tree",
+    "current_positives": 43,
+    "future_positives": 23
+  },
+  {
+    "scenario_id": 171,
+    "split": "train",
+    "services": 62,
+    "edges": 122,
+    "topology": "random",
+    "current_positives": 186,
+    "future_positives": 156
+  },
+  {
+    "scenario_id": 172,
+    "split": "train",
+    "services": 15,
+    "edges": 14,
+    "topology": "chain",
+    "current_positives": 34,
+    "future_positives": 24
+  },
+  {
+    "scenario_id": 173,
+    "split": "train",
+    "services": 61,
+    "edges": 60,
+    "topology": "star",
+    "current_positives": 93,
+    "future_positives": 38
+  },
+  {
+    "scenario_id": 174,
+    "split": "train",
+    "services": 25,
+    "edges": 24,
+    "topology": "tree",
+    "current_positives": 27,
+    "future_positives": 20
+  },
+  {
+    "scenario_id": 175,
+    "split": "train",
+    "services": 12,
+    "edges": 20,
+    "topology": "random",
+    "current_positives": 7,
+    "future_positives": 0
+  },
+  {
+    "scenario_id": 176,
+    "split": "train",
+    "services": 26,
+    "edges": 25,
+    "topology": "chain",
+    "current_positives": 61,
+    "future_positives": 36
+  },
+  {
+    "scenario_id": 177,
+    "split": "train",
+    "services": 89,
+    "edges": 88,
+    "topology": "star",
+    "current_positives": 109,
+    "future_positives": 30
+  },
+  {
+    "scenario_id": 178,
+    "split": "train",
+    "services": 57,
+    "edges": 56,
+    "topology": "tree",
+    "current_positives": 0,
+    "future_positives": 0
+  },
+  {
+    "scenario_id": 179,
+    "split": "train",
+    "services": 92,
+    "edges": 178,
+    "topology": "random",
+    "current_positives": 0,
+    "future_positives": 0
+  },
+  {
+    "scenario_id": 180,
+    "split": "train",
+    "services": 16,
+    "edges": 15,
+    "topology": "chain",
+    "current_positives": 17,
+    "future_positives": 8
+  },
+  {
+    "scenario_id": 181,
+    "split": "train",
+    "services": 7,
+    "edges": 6,
+    "topology": "star",
+    "current_positives": 12,
+    "future_positives": 4
+  },
+  {
+    "scenario_id": 182,
+    "split": "train",
+    "services": 40,
+    "edges": 39,
+    "topology": "tree",
+    "current_positives": 56,
+    "future_positives": 32
+  },
+  {
+    "scenario_id": 183,
+    "split": "train",
+    "services": 15,
+    "edges": 23,
+    "topology": "random",
+    "current_positives": 45,
+    "future_positives": 43
+  },
+  {
+    "scenario_id": 184,
+    "split": "train",
+    "services": 19,
+    "edges": 18,
+    "topology": "chain",
+    "current_positives": 38,
+    "future_positives": 19
+  },
+  {
+    "scenario_id": 185,
+    "split": "train",
+    "services": 98,
+    "edges": 97,
+    "topology": "star",
+    "current_positives": 121,
+    "future_positives": 43
+  },
+  {
+    "scenario_id": 186,
+    "split": "train",
+    "services": 25,
+    "edges": 24,
+    "topology": "tree",
+    "current_positives": 7,
+    "future_positives": 0
+  },
+  {
+    "scenario_id": 187,
+    "split": "train",
+    "services": 97,
+    "edges": 188,
+    "topology": "random",
+    "current_positives": 163,
+    "future_positives": 132
+  },
+  {
+    "scenario_id": 188,
+    "split": "train",
+    "services": 93,
+    "edges": 92,
+    "topology": "chain",
+    "current_positives": 0,
+    "future_positives": 0
+  },
+  {
+    "scenario_id": 189,
+    "split": "train",
+    "services": 78,
+    "edges": 77,
+    "topology": "star",
+    "current_positives": 99,
+    "future_positives": 29
+  },
+  {
+    "scenario_id": 190,
+    "split": "train",
+    "services": 21,
+    "edges": 20,
+    "topology": "tree",
+    "current_positives": 14,
+    "future_positives": 0
+  },
+  {
+    "scenario_id": 191,
+    "split": "train",
+    "services": 91,
+    "edges": 179,
+    "topology": "random",
+    "current_positives": 295,
+    "future_positives": 247
+  },
+  {
+    "scenario_id": 192,
+    "split": "train",
+    "services": 91,
+    "edges": 90,
+    "topology": "chain",
+    "current_positives": 202,
+    "future_positives": 147
+  },
+  {
+    "scenario_id": 193,
+    "split": "train",
+    "services": 55,
+    "edges": 54,
+    "topology": "star",
+    "current_positives": 75,
+    "future_positives": 16
+  },
+  {
+    "scenario_id": 194,
+    "split": "train",
+    "services": 13,
+    "edges": 12,
+    "topology": "tree",
+    "current_positives": 44,
+    "future_positives": 43
+  },
+  {
+    "scenario_id": 195,
+    "split": "train",
+    "services": 26,
+    "edges": 48,
+    "topology": "random",
+    "current_positives": 76,
+    "future_positives": 83
+  },
+  {
+    "scenario_id": 196,
+    "split": "train",
+    "services": 43,
+    "edges": 42,
+    "topology": "chain",
+    "current_positives": 81,
+    "future_positives": 68
+  },
+  {
+    "scenario_id": 197,
+    "split": "train",
+    "services": 11,
+    "edges": 10,
+    "topology": "star",
+    "current_positives": 13,
+    "future_positives": 4
+  },
+  {
+    "scenario_id": 198,
+    "split": "train",
+    "services": 15,
+    "edges": 14,
+    "topology": "tree",
+    "current_positives": 0,
+    "future_positives": 0
+  },
+  {
+    "scenario_id": 199,
+    "split": "train",
+    "services": 72,
+    "edges": 140,
+    "topology": "random",
+    "current_positives": 133,
+    "future_positives": 85
+  },
+  {
+    "scenario_id": 200,
+    "split": "train",
+    "services": 82,
+    "edges": 81,
+    "topology": "chain",
+    "current_positives": 167,
+    "future_positives": 121
+  },
+  {
+    "scenario_id": 201,
+    "split": "train",
+    "services": 46,
+    "edges": 45,
+    "topology": "star",
+    "current_positives": 83,
+    "future_positives": 23
+  },
+  {
+    "scenario_id": 202,
+    "split": "train",
+    "services": 75,
+    "edges": 74,
+    "topology": "tree",
+    "current_positives": 114,
+    "future_positives": 72
+  },
+  {
+    "scenario_id": 203,
+    "split": "train",
+    "services": 33,
+    "edges": 64,
+    "topology": "random",
+    "current_positives": 51,
+    "future_positives": 29
+  },
+  {
+    "scenario_id": 204,
+    "split": "train",
+    "services": 94,
+    "edges": 93,
+    "topology": "chain",
+    "current_positives": 0,
+    "future_positives": 0
+  },
+  {
+    "scenario_id": 205,
+    "split": "train",
+    "services": 12,
+    "edges": 11,
+    "topology": "star",
+    "current_positives": 0,
+    "future_positives": 0
+  },
+  {
+    "scenario_id": 206,
+    "split": "train",
+    "services": 74,
+    "edges": 73,
+    "topology": "tree",
+    "current_positives": 115,
+    "future_positives": 60
+  },
+  {
+    "scenario_id": 207,
+    "split": "train",
+    "services": 33,
+    "edges": 61,
+    "topology": "random",
+    "current_positives": 355,
+    "future_positives": 272
+  },
+  {
+    "scenario_id": 208,
+    "split": "train",
+    "services": 67,
+    "edges": 66,
+    "topology": "chain",
+    "current_positives": 0,
+    "future_positives": 0
+  },
+  {
+    "scenario_id": 209,
+    "split": "train",
+    "services": 58,
+    "edges": 57,
+    "topology": "star",
+    "current_positives": 0,
+    "future_positives": 0
+  },
+  {
+    "scenario_id": 210,
+    "split": "train",
+    "services": 22,
+    "edges": 21,
+    "topology": "tree",
+    "current_positives": 0,
+    "future_positives": 0
+  },
+  {
+    "scenario_id": 211,
+    "split": "train",
+    "services": 48,
+    "edges": 93,
+    "topology": "random",
+    "current_positives": 171,
+    "future_positives": 158
+  },
+  {
+    "scenario_id": 212,
+    "split": "train",
+    "services": 97,
+    "edges": 96,
+    "topology": "chain",
+    "current_positives": 154,
+    "future_positives": 106
+  },
+  {
+    "scenario_id": 213,
+    "split": "train",
+    "services": 17,
+    "edges": 16,
+    "topology": "star",
+    "current_positives": 23,
+    "future_positives": 4
+  },
+  {
+    "scenario_id": 214,
+    "split": "train",
+    "services": 19,
+    "edges": 18,
+    "topology": "tree",
+    "current_positives": 53,
+    "future_positives": 43
+  },
+  {
+    "scenario_id": 215,
+    "split": "train",
+    "services": 70,
+    "edges": 137,
+    "topology": "random",
+    "current_positives": 0,
+    "future_positives": 0
+  },
+  {
+    "scenario_id": 216,
+    "split": "train",
+    "services": 96,
+    "edges": 95,
+    "topology": "chain",
+    "current_positives": 177,
+    "future_positives": 140
+  },
+  {
+    "scenario_id": 217,
+    "split": "train",
+    "services": 90,
+    "edges": 89,
+    "topology": "star",
+    "current_positives": 124,
+    "future_positives": 34
+  },
+  {
+    "scenario_id": 218,
+    "split": "train",
+    "services": 82,
+    "edges": 81,
+    "topology": "tree",
+    "current_positives": 78,
+    "future_positives": 22
+  },
+  {
+    "scenario_id": 219,
+    "split": "train",
+    "services": 63,
+    "edges": 122,
+    "topology": "random",
+    "current_positives": 93,
+    "future_positives": 64
+  },
+  {
+    "scenario_id": 220,
+    "split": "train",
+    "services": 45,
+    "edges": 44,
+    "topology": "chain",
+    "current_positives": 81,
+    "future_positives": 58
+  },
+  {
+    "scenario_id": 221,
+    "split": "train",
+    "services": 40,
+    "edges": 39,
+    "topology": "star",
+    "current_positives": 52,
+    "future_positives": 12
+  },
+  {
+    "scenario_id": 222,
+    "split": "train",
+    "services": 59,
+    "edges": 58,
+    "topology": "tree",
+    "current_positives": 130,
+    "future_positives": 90
+  },
+  {
+    "scenario_id": 223,
+    "split": "train",
+    "services": 35,
+    "edges": 68,
+    "topology": "random",
+    "current_positives": 49,
+    "future_positives": 16
+  },
+  {
+    "scenario_id": 224,
+    "split": "train",
+    "services": 63,
+    "edges": 62,
+    "topology": "chain",
+    "current_positives": 109,
+    "future_positives": 66
+  },
+  {
+    "scenario_id": 225,
+    "split": "train",
+    "services": 52,
+    "edges": 51,
+    "topology": "star",
+    "current_positives": 66,
+    "future_positives": 17
+  },
+  {
+    "scenario_id": 226,
+    "split": "train",
+    "services": 91,
+    "edges": 90,
+    "topology": "tree",
+    "current_positives": 110,
+    "future_positives": 50
+  },
+  {
+    "scenario_id": 227,
+    "split": "train",
+    "services": 28,
+    "edges": 49,
+    "topology": "random",
+    "current_positives": 33,
+    "future_positives": 8
+  },
+  {
+    "scenario_id": 228,
+    "split": "train",
+    "services": 60,
+    "edges": 59,
+    "topology": "chain",
+    "current_positives": 101,
+    "future_positives": 55
+  },
+  {
+    "scenario_id": 229,
+    "split": "train",
+    "services": 18,
+    "edges": 17,
+    "topology": "star",
+    "current_positives": 0,
+    "future_positives": 0
+  },
+  {
+    "scenario_id": 230,
+    "split": "train",
+    "services": 43,
+    "edges": 42,
+    "topology": "tree",
+    "current_positives": 75,
+    "future_positives": 57
+  },
+  {
+    "scenario_id": 231,
+    "split": "train",
+    "services": 47,
+    "edges": 88,
+    "topology": "random",
+    "current_positives": 0,
+    "future_positives": 0
+  },
+  {
+    "scenario_id": 232,
+    "split": "train",
+    "services": 76,
+    "edges": 75,
+    "topology": "chain",
+    "current_positives": 125,
+    "future_positives": 71
+  },
+  {
+    "scenario_id": 233,
+    "split": "train",
+    "services": 86,
+    "edges": 85,
+    "topology": "star",
+    "current_positives": 115,
+    "future_positives": 35
+  },
+  {
+    "scenario_id": 234,
+    "split": "train",
+    "services": 6,
+    "edges": 5,
+    "topology": "tree",
+    "current_positives": 0,
+    "future_positives": 0
+  },
+  {
+    "scenario_id": 235,
+    "split": "train",
+    "services": 50,
+    "edges": 94,
+    "topology": "random",
+    "current_positives": 85,
+    "future_positives": 64
+  },
+  {
+    "scenario_id": 236,
+    "split": "train",
+    "services": 71,
+    "edges": 70,
+    "topology": "chain",
+    "current_positives": 0,
+    "future_positives": 0
+  },
+  {
+    "scenario_id": 237,
+    "split": "train",
+    "services": 83,
+    "edges": 82,
+    "topology": "star",
+    "current_positives": 111,
+    "future_positives": 26
+  },
+  {
+    "scenario_id": 238,
+    "split": "train",
+    "services": 20,
+    "edges": 19,
+    "topology": "tree",
+    "current_positives": 61,
+    "future_positives": 60
+  },
+  {
+    "scenario_id": 239,
+    "split": "train",
+    "services": 26,
+    "edges": 47,
+    "topology": "random",
+    "current_positives": 44,
+    "future_positives": 11
+  },
+  {
+    "scenario_id": 240,
+    "split": "train",
+    "services": 56,
+    "edges": 55,
+    "topology": "chain",
+    "current_positives": 86,
+    "future_positives": 59
+  },
+  {
+    "scenario_id": 241,
+    "split": "train",
+    "services": 36,
+    "edges": 35,
+    "topology": "star",
+    "current_positives": 51,
+    "future_positives": 18
+  },
+  {
+    "scenario_id": 242,
+    "split": "train",
+    "services": 7,
+    "edges": 6,
+    "topology": "tree",
+    "current_positives": 5,
+    "future_positives": 0
+  },
+  {
+    "scenario_id": 243,
+    "split": "train",
+    "services": 73,
+    "edges": 142,
+    "topology": "random",
+    "current_positives": 130,
+    "future_positives": 68
+  },
+  {
+    "scenario_id": 244,
+    "split": "train",
+    "services": 9,
+    "edges": 8,
+    "topology": "chain",
+    "current_positives": 0,
+    "future_positives": 0
+  },
+  {
+    "scenario_id": 245,
+    "split": "train",
+    "services": 67,
+    "edges": 66,
+    "topology": "star",
+    "current_positives": 115,
+    "future_positives": 32
+  },
+  {
+    "scenario_id": 246,
+    "split": "train",
+    "services": 63,
+    "edges": 62,
+    "topology": "tree",
+    "current_positives": 76,
+    "future_positives": 21
+  },
+  {
+    "scenario_id": 247,
+    "split": "train",
+    "services": 54,
+    "edges": 103,
+    "topology": "random",
+    "current_positives": 121,
+    "future_positives": 90
+  },
+  {
+    "scenario_id": 248,
+    "split": "train",
+    "services": 46,
+    "edges": 45,
+    "topology": "chain",
+    "current_positives": 86,
+    "future_positives": 58
+  },
+  {
+    "scenario_id": 249,
+    "split": "train",
+    "services": 6,
+    "edges": 5,
+    "topology": "star",
+    "current_positives": 11,
+    "future_positives": 4
+  },
+  {
+    "scenario_id": 250,
+    "split": "train",
+    "services": 55,
+    "edges": 54,
+    "topology": "tree",
+    "current_positives": 55,
+    "future_positives": 4
+  },
+  {
+    "scenario_id": 251,
+    "split": "train",
+    "services": 8,
+    "edges": 12,
+    "topology": "random",
+    "current_positives": 11,
+    "future_positives": 0
+  },
+  {
+    "scenario_id": 252,
+    "split": "train",
+    "services": 30,
+    "edges": 29,
+    "topology": "chain",
+    "current_positives": 57,
+    "future_positives": 43
+  },
+  {
+    "scenario_id": 253,
+    "split": "train",
+    "services": 8,
+    "edges": 7,
+    "topology": "star",
+    "current_positives": 7,
+    "future_positives": 4
+  },
+  {
+    "scenario_id": 254,
+    "split": "train",
+    "services": 74,
+    "edges": 73,
+    "topology": "tree",
+    "current_positives": 105,
+    "future_positives": 81
+  },
+  {
+    "scenario_id": 255,
+    "split": "train",
+    "services": 66,
+    "edges": 129,
+    "topology": "random",
+    "current_positives": 76,
+    "future_positives": 40
+  },
+  {
+    "scenario_id": 256,
+    "split": "train",
+    "services": 98,
+    "edges": 97,
+    "topology": "chain",
+    "current_positives": 0,
+    "future_positives": 0
+  },
+  {
+    "scenario_id": 257,
+    "split": "train",
+    "services": 66,
+    "edges": 65,
+    "topology": "star",
+    "current_positives": 64,
+    "future_positives": 21
+  },
+  {
+    "scenario_id": 258,
+    "split": "train",
+    "services": 87,
+    "edges": 86,
+    "topology": "tree",
+    "current_positives": 356,
+    "future_positives": 327
+  },
+  {
+    "scenario_id": 259,
+    "split": "train",
+    "services": 54,
+    "edges": 104,
+    "topology": "random",
+    "current_positives": 119,
+    "future_positives": 121
+  },
+  {
+    "scenario_id": 260,
+    "split": "train",
+    "services": 33,
+    "edges": 32,
+    "topology": "chain",
+    "current_positives": 29,
+    "future_positives": 12
+  },
+  {
+    "scenario_id": 261,
+    "split": "train",
+    "services": 75,
+    "edges": 74,
+    "topology": "star",
+    "current_positives": 86,
+    "future_positives": 23
+  },
+  {
+    "scenario_id": 262,
+    "split": "train",
+    "services": 43,
+    "edges": 42,
+    "topology": "tree",
+    "current_positives": 138,
+    "future_positives": 81
+  },
+  {
+    "scenario_id": 263,
+    "split": "train",
+    "services": 62,
+    "edges": 121,
+    "topology": "random",
+    "current_positives": 138,
+    "future_positives": 100
+  },
+  {
+    "scenario_id": 264,
+    "split": "train",
+    "services": 52,
+    "edges": 51,
+    "topology": "chain",
+    "current_positives": 126,
+    "future_positives": 91
+  },
+  {
+    "scenario_id": 265,
+    "split": "train",
+    "services": 7,
+    "edges": 6,
+    "topology": "star",
+    "current_positives": 3,
+    "future_positives": 0
+  },
+  {
+    "scenario_id": 266,
+    "split": "train",
+    "services": 64,
+    "edges": 63,
+    "topology": "tree",
+    "current_positives": 53,
+    "future_positives": 12
+  },
+  {
+    "scenario_id": 267,
+    "split": "train",
+    "services": 61,
+    "edges": 118,
+    "topology": "random",
+    "current_positives": 178,
+    "future_positives": 113
+  },
+  {
+    "scenario_id": 268,
+    "split": "train",
+    "services": 54,
+    "edges": 53,
+    "topology": "chain",
+    "current_positives": 76,
+    "future_positives": 43
+  },
+  {
+    "scenario_id": 269,
+    "split": "train",
+    "services": 92,
+    "edges": 91,
+    "topology": "star",
+    "current_positives": 97,
+    "future_positives": 27
+  },
+  {
+    "scenario_id": 270,
+    "split": "train",
+    "services": 54,
+    "edges": 53,
+    "topology": "tree",
+    "current_positives": 0,
+    "future_positives": 0
+  },
+  {
+    "scenario_id": 271,
+    "split": "train",
+    "services": 71,
+    "edges": 141,
+    "topology": "random",
+    "current_positives": 85,
+    "future_positives": 40
+  },
+  {
+    "scenario_id": 272,
+    "split": "train",
+    "services": 95,
+    "edges": 94,
+    "topology": "chain",
+    "current_positives": 208,
+    "future_positives": 154
+  },
+  {
+    "scenario_id": 273,
+    "split": "train",
+    "services": 18,
+    "edges": 17,
+    "topology": "star",
+    "current_positives": 28,
+    "future_positives": 8
+  },
+  {
+    "scenario_id": 274,
+    "split": "train",
+    "services": 82,
+    "edges": 81,
+    "topology": "tree",
+    "current_positives": 114,
+    "future_positives": 60
+  },
+  {
+    "scenario_id": 275,
+    "split": "train",
+    "services": 86,
+    "edges": 170,
+    "topology": "random",
+    "current_positives": 103,
+    "future_positives": 29
+  },
+  {
+    "scenario_id": 276,
+    "split": "train",
+    "services": 33,
+    "edges": 32,
+    "topology": "chain",
+    "current_positives": 0,
+    "future_positives": 0
+  },
+  {
+    "scenario_id": 277,
+    "split": "train",
+    "services": 24,
+    "edges": 23,
+    "topology": "star",
+    "current_positives": 10,
+    "future_positives": 3
+  },
+  {
+    "scenario_id": 278,
+    "split": "train",
+    "services": 16,
+    "edges": 15,
+    "topology": "tree",
+    "current_positives": 43,
+    "future_positives": 14
+  },
+  {
+    "scenario_id": 279,
+    "split": "train",
+    "services": 36,
+    "edges": 69,
+    "topology": "random",
+    "current_positives": 39,
+    "future_positives": 13
+  },
+  {
+    "scenario_id": 280,
+    "split": "train",
+    "services": 93,
+    "edges": 92,
+    "topology": "chain",
+    "current_positives": 194,
+    "future_positives": 134
+  },
+  {
+    "scenario_id": 281,
+    "split": "train",
+    "services": 9,
+    "edges": 8,
+    "topology": "star",
+    "current_positives": 8,
+    "future_positives": 4
+  },
+  {
+    "scenario_id": 282,
+    "split": "train",
+    "services": 52,
+    "edges": 51,
+    "topology": "tree",
+    "current_positives": 66,
+    "future_positives": 25
+  },
+  {
+    "scenario_id": 283,
+    "split": "train",
+    "services": 35,
+    "edges": 63,
+    "topology": "random",
+    "current_positives": 48,
+    "future_positives": 32
+  },
+  {
+    "scenario_id": 284,
+    "split": "train",
+    "services": 58,
+    "edges": 57,
+    "topology": "chain",
+    "current_positives": 137,
+    "future_positives": 119
+  },
+  {
+    "scenario_id": 285,
+    "split": "train",
+    "services": 35,
+    "edges": 34,
+    "topology": "star",
+    "current_positives": 35,
+    "future_positives": 15
+  },
+  {
+    "scenario_id": 286,
+    "split": "train",
+    "services": 15,
+    "edges": 14,
+    "topology": "tree",
+    "current_positives": 0,
+    "future_positives": 0
+  },
+  {
+    "scenario_id": 287,
+    "split": "train",
+    "services": 29,
+    "edges": 56,
+    "topology": "random",
+    "current_positives": 0,
+    "future_positives": 0
+  },
+  {
+    "scenario_id": 288,
+    "split": "train",
+    "services": 9,
+    "edges": 8,
+    "topology": "chain",
+    "current_positives": 21,
+    "future_positives": 16
+  },
+  {
+    "scenario_id": 289,
+    "split": "train",
+    "services": 31,
+    "edges": 30,
+    "topology": "star",
+    "current_positives": 31,
+    "future_positives": 11
+  },
+  {
+    "scenario_id": 290,
+    "split": "train",
+    "services": 57,
+    "edges": 56,
+    "topology": "tree",
+    "current_positives": 116,
+    "future_positives": 60
+  },
+  {
+    "scenario_id": 291,
+    "split": "train",
+    "services": 43,
+    "edges": 83,
+    "topology": "random",
+    "current_positives": 42,
+    "future_positives": 32
+  },
+  {
+    "scenario_id": 292,
+    "split": "train",
+    "services": 48,
+    "edges": 47,
+    "topology": "chain",
+    "current_positives": 74,
+    "future_positives": 48
+  },
+  {
+    "scenario_id": 293,
+    "split": "train",
+    "services": 31,
+    "edges": 30,
+    "topology": "star",
+    "current_positives": 0,
+    "future_positives": 0
+  },
+  {
+    "scenario_id": 294,
+    "split": "train",
+    "services": 21,
+    "edges": 20,
+    "topology": "tree",
+    "current_positives": 54,
+    "future_positives": 45
+  },
+  {
+    "scenario_id": 295,
+    "split": "train",
+    "services": 9,
+    "edges": 14,
+    "topology": "random",
+    "current_positives": 3,
+    "future_positives": 0
+  },
+  {
+    "scenario_id": 296,
+    "split": "train",
+    "services": 40,
+    "edges": 39,
+    "topology": "chain",
+    "current_positives": 75,
+    "future_positives": 42
+  },
+  {
+    "scenario_id": 297,
+    "split": "train",
+    "services": 74,
+    "edges": 73,
+    "topology": "star",
+    "current_positives": 83,
+    "future_positives": 24
+  },
+  {
+    "scenario_id": 298,
+    "split": "train",
+    "services": 77,
+    "edges": 76,
+    "topology": "tree",
+    "current_positives": 0,
+    "future_positives": 0
+  },
+  {
+    "scenario_id": 299,
+    "split": "train",
+    "services": 48,
+    "edges": 94,
+    "topology": "random",
+    "current_positives": 142,
+    "future_positives": 173
+  },
+  {
+    "scenario_id": 300,
+    "split": "validation",
+    "services": 62,
+    "edges": 61,
+    "topology": "chain",
+    "current_positives": 0,
+    "future_positives": 0
+  },
+  {
+    "scenario_id": 301,
+    "split": "validation",
+    "services": 18,
+    "edges": 17,
+    "topology": "star",
+    "current_positives": 21,
+    "future_positives": 8
+  },
+  {
+    "scenario_id": 302,
+    "split": "validation",
+    "services": 33,
+    "edges": 32,
+    "topology": "tree",
+    "current_positives": 0,
+    "future_positives": 0
+  },
+  {
+    "scenario_id": 303,
+    "split": "validation",
+    "services": 62,
+    "edges": 120,
+    "topology": "random",
+    "current_positives": 223,
+    "future_positives": 236
+  },
+  {
+    "scenario_id": 304,
+    "split": "validation",
+    "services": 9,
+    "edges": 8,
+    "topology": "chain",
+    "current_positives": 21,
+    "future_positives": 9
+  },
+  {
+    "scenario_id": 305,
+    "split": "validation",
+    "services": 83,
+    "edges": 82,
+    "topology": "star",
+    "current_positives": 109,
+    "future_positives": 26
+  },
+  {
+    "scenario_id": 306,
+    "split": "validation",
+    "services": 63,
+    "edges": 62,
+    "topology": "tree",
+    "current_positives": 104,
+    "future_positives": 64
+  },
+  {
+    "scenario_id": 307,
+    "split": "validation",
+    "services": 6,
+    "edges": 9,
+    "topology": "random",
+    "current_positives": 10,
+    "future_positives": 5
+  },
+  {
+    "scenario_id": 308,
+    "split": "validation",
+    "services": 96,
+    "edges": 95,
+    "topology": "chain",
+    "current_positives": 185,
+    "future_positives": 121
+  },
+  {
+    "scenario_id": 309,
+    "split": "validation",
+    "services": 66,
+    "edges": 65,
+    "topology": "star",
+    "current_positives": 78,
+    "future_positives": 22
+  },
+  {
+    "scenario_id": 310,
+    "split": "validation",
+    "services": 43,
+    "edges": 42,
+    "topology": "tree",
+    "current_positives": 150,
+    "future_positives": 134
+  },
+  {
+    "scenario_id": 311,
+    "split": "validation",
+    "services": 80,
+    "edges": 156,
+    "topology": "random",
+    "current_positives": 476,
+    "future_positives": 461
+  },
+  {
+    "scenario_id": 312,
+    "split": "validation",
+    "services": 23,
+    "edges": 22,
+    "topology": "chain",
+    "current_positives": 41,
+    "future_positives": 29
+  },
+  {
+    "scenario_id": 313,
+    "split": "validation",
+    "services": 98,
+    "edges": 97,
+    "topology": "star",
+    "current_positives": 115,
+    "future_positives": 30
+  },
+  {
+    "scenario_id": 314,
+    "split": "validation",
+    "services": 87,
+    "edges": 86,
+    "topology": "tree",
+    "current_positives": 0,
+    "future_positives": 0
+  },
+  {
+    "scenario_id": 315,
+    "split": "validation",
+    "services": 39,
+    "edges": 73,
+    "topology": "random",
+    "current_positives": 57,
+    "future_positives": 31
+  },
+  {
+    "scenario_id": 316,
+    "split": "validation",
+    "services": 79,
+    "edges": 78,
+    "topology": "chain",
+    "current_positives": 163,
+    "future_positives": 137
+  },
+  {
+    "scenario_id": 317,
+    "split": "validation",
+    "services": 15,
+    "edges": 14,
+    "topology": "star",
+    "current_positives": 33,
+    "future_positives": 11
+  },
+  {
+    "scenario_id": 318,
+    "split": "validation",
+    "services": 92,
+    "edges": 91,
+    "topology": "tree",
+    "current_positives": 0,
+    "future_positives": 0
+  },
+  {
+    "scenario_id": 319,
+    "split": "validation",
+    "services": 33,
+    "edges": 63,
+    "topology": "random",
+    "current_positives": 0,
+    "future_positives": 0
+  },
+  {
+    "scenario_id": 320,
+    "split": "validation",
+    "services": 93,
+    "edges": 92,
+    "topology": "chain",
+    "current_positives": 148,
+    "future_positives": 98
+  },
+  {
+    "scenario_id": 321,
+    "split": "validation",
+    "services": 88,
+    "edges": 87,
+    "topology": "star",
+    "current_positives": 110,
+    "future_positives": 27
+  },
+  {
+    "scenario_id": 322,
+    "split": "validation",
+    "services": 10,
+    "edges": 9,
+    "topology": "tree",
+    "current_positives": 3,
+    "future_positives": 0
+  },
+  {
+    "scenario_id": 323,
+    "split": "validation",
+    "services": 73,
+    "edges": 143,
+    "topology": "random",
+    "current_positives": 0,
+    "future_positives": 0
+  },
+  {
+    "scenario_id": 324,
+    "split": "validation",
+    "services": 93,
+    "edges": 92,
+    "topology": "chain",
+    "current_positives": 0,
+    "future_positives": 0
+  },
+  {
+    "scenario_id": 325,
+    "split": "validation",
+    "services": 42,
+    "edges": 41,
+    "topology": "star",
+    "current_positives": 56,
+    "future_positives": 18
+  },
+  {
+    "scenario_id": 326,
+    "split": "validation",
+    "services": 45,
+    "edges": 44,
+    "topology": "tree",
+    "current_positives": 42,
+    "future_positives": 16
+  },
+  {
+    "scenario_id": 327,
+    "split": "validation",
+    "services": 31,
+    "edges": 60,
+    "topology": "random",
+    "current_positives": 39,
+    "future_positives": 10
+  },
+  {
+    "scenario_id": 328,
+    "split": "validation",
+    "services": 89,
+    "edges": 88,
+    "topology": "chain",
+    "current_positives": 0,
+    "future_positives": 0
+  },
+  {
+    "scenario_id": 329,
+    "split": "validation",
+    "services": 9,
+    "edges": 8,
+    "topology": "star",
+    "current_positives": 8,
+    "future_positives": 0
+  },
+  {
+    "scenario_id": 330,
+    "split": "validation",
+    "services": 50,
+    "edges": 49,
+    "topology": "tree",
+    "current_positives": 109,
+    "future_positives": 103
+  },
+  {
+    "scenario_id": 331,
+    "split": "validation",
+    "services": 57,
+    "edges": 110,
+    "topology": "random",
+    "current_positives": 197,
+    "future_positives": 163
+  },
+  {
+    "scenario_id": 332,
+    "split": "validation",
+    "services": 35,
+    "edges": 34,
+    "topology": "chain",
+    "current_positives": 70,
+    "future_positives": 38
+  },
+  {
+    "scenario_id": 333,
+    "split": "validation",
+    "services": 36,
+    "edges": 35,
+    "topology": "star",
+    "current_positives": 0,
+    "future_positives": 0
+  },
+  {
+    "scenario_id": 334,
+    "split": "validation",
+    "services": 67,
+    "edges": 66,
+    "topology": "tree",
+    "current_positives": 0,
+    "future_positives": 0
+  },
+  {
+    "scenario_id": 335,
+    "split": "validation",
+    "services": 77,
+    "edges": 152,
+    "topology": "random",
+    "current_positives": 0,
+    "future_positives": 0
+  },
+  {
+    "scenario_id": 336,
+    "split": "validation",
+    "services": 45,
+    "edges": 44,
+    "topology": "chain",
+    "current_positives": 112,
+    "future_positives": 86
+  },
+  {
+    "scenario_id": 337,
+    "split": "validation",
+    "services": 33,
+    "edges": 32,
+    "topology": "star",
+    "current_positives": 40,
+    "future_positives": 11
+  },
+  {
+    "scenario_id": 338,
+    "split": "validation",
+    "services": 52,
+    "edges": 51,
+    "topology": "tree",
+    "current_positives": 172,
+    "future_positives": 157
+  },
+  {
+    "scenario_id": 339,
+    "split": "validation",
+    "services": 62,
+    "edges": 119,
+    "topology": "random",
+    "current_positives": 141,
+    "future_positives": 91
+  },
+  {
+    "scenario_id": 340,
+    "split": "validation",
+    "services": 82,
+    "edges": 81,
+    "topology": "chain",
+    "current_positives": 138,
+    "future_positives": 106
+  },
+  {
+    "scenario_id": 341,
+    "split": "validation",
+    "services": 35,
+    "edges": 34,
+    "topology": "star",
+    "current_positives": 0,
+    "future_positives": 0
+  },
+  {
+    "scenario_id": 342,
+    "split": "validation",
+    "services": 14,
+    "edges": 13,
+    "topology": "tree",
+    "current_positives": 11,
+    "future_positives": 0
+  },
+  {
+    "scenario_id": 343,
+    "split": "validation",
+    "services": 91,
+    "edges": 181,
+    "topology": "random",
+    "current_positives": 110,
+    "future_positives": 77
+  },
+  {
+    "scenario_id": 344,
+    "split": "validation",
+    "services": 98,
+    "edges": 97,
+    "topology": "chain",
+    "current_positives": 0,
+    "future_positives": 0
+  },
+  {
+    "scenario_id": 345,
+    "split": "validation",
+    "services": 66,
+    "edges": 65,
+    "topology": "star",
+    "current_positives": 0,
+    "future_positives": 0
+  },
+  {
+    "scenario_id": 346,
+    "split": "validation",
+    "services": 53,
+    "edges": 52,
+    "topology": "tree",
+    "current_positives": 144,
+    "future_positives": 89
+  },
+  {
+    "scenario_id": 347,
+    "split": "validation",
+    "services": 70,
+    "edges": 136,
+    "topology": "random",
+    "current_positives": 163,
+    "future_positives": 87
+  },
+  {
+    "scenario_id": 348,
+    "split": "validation",
+    "services": 34,
+    "edges": 33,
+    "topology": "chain",
+    "current_positives": 41,
+    "future_positives": 24
+  },
+  {
+    "scenario_id": 349,
+    "split": "validation",
+    "services": 72,
+    "edges": 71,
+    "topology": "star",
+    "current_positives": 87,
+    "future_positives": 26
+  },
+  {
+    "scenario_id": 350,
+    "split": "validation",
+    "services": 11,
+    "edges": 10,
+    "topology": "tree",
+    "current_positives": 16,
+    "future_positives": 4
+  },
+  {
+    "scenario_id": 351,
+    "split": "validation",
+    "services": 73,
+    "edges": 142,
+    "topology": "random",
+    "current_positives": 318,
+    "future_positives": 246
+  },
+  {
+    "scenario_id": 352,
+    "split": "validation",
+    "services": 8,
+    "edges": 7,
+    "topology": "chain",
+    "current_positives": 20,
+    "future_positives": 12
+  },
+  {
+    "scenario_id": 353,
+    "split": "validation",
+    "services": 63,
+    "edges": 62,
+    "topology": "star",
+    "current_positives": 85,
+    "future_positives": 23
+  },
+  {
+    "scenario_id": 354,
+    "split": "validation",
+    "services": 98,
+    "edges": 97,
+    "topology": "tree",
+    "current_positives": 124,
+    "future_positives": 44
+  },
+  {
+    "scenario_id": 355,
+    "split": "validation",
+    "services": 75,
+    "edges": 145,
+    "topology": "random",
+    "current_positives": 412,
+    "future_positives": 342
+  },
+  {
+    "scenario_id": 356,
+    "split": "validation",
+    "services": 28,
+    "edges": 27,
+    "topology": "chain",
+    "current_positives": 43,
+    "future_positives": 29
+  },
+  {
+    "scenario_id": 357,
+    "split": "validation",
+    "services": 84,
+    "edges": 83,
+    "topology": "star",
+    "current_positives": 0,
+    "future_positives": 0
+  },
+  {
+    "scenario_id": 358,
+    "split": "validation",
+    "services": 66,
+    "edges": 65,
+    "topology": "tree",
+    "current_positives": 83,
+    "future_positives": 35
+  },
+  {
+    "scenario_id": 359,
+    "split": "validation",
+    "services": 32,
+    "edges": 58,
+    "topology": "random",
+    "current_positives": 38,
+    "future_positives": 15
+  },
+  {
+    "scenario_id": 360,
+    "split": "validation",
+    "services": 25,
+    "edges": 24,
+    "topology": "chain",
+    "current_positives": 0,
+    "future_positives": 0
+  },
+  {
+    "scenario_id": 361,
+    "split": "validation",
+    "services": 46,
+    "edges": 45,
+    "topology": "star",
+    "current_positives": 48,
+    "future_positives": 17
+  },
+  {
+    "scenario_id": 362,
+    "split": "validation",
+    "services": 5,
+    "edges": 4,
+    "topology": "tree",
+    "current_positives": 8,
+    "future_positives": 0
+  },
+  {
+    "scenario_id": 363,
+    "split": "validation",
+    "services": 11,
+    "edges": 18,
+    "topology": "random",
+    "current_positives": 7,
+    "future_positives": 0
+  },
+  {
+    "scenario_id": 364,
+    "split": "validation",
+    "services": 66,
+    "edges": 65,
+    "topology": "chain",
+    "current_positives": 133,
+    "future_positives": 81
+  },
+  {
+    "scenario_id": 365,
+    "split": "validation",
+    "services": 39,
+    "edges": 38,
+    "topology": "star",
+    "current_positives": 0,
+    "future_positives": 0
+  },
+  {
+    "scenario_id": 366,
+    "split": "validation",
+    "services": 22,
+    "edges": 21,
+    "topology": "tree",
+    "current_positives": 33,
+    "future_positives": 17
+  },
+  {
+    "scenario_id": 367,
+    "split": "validation",
+    "services": 13,
+    "edges": 21,
+    "topology": "random",
+    "current_positives": 8,
+    "future_positives": 0
+  },
+  {
+    "scenario_id": 368,
+    "split": "validation",
+    "services": 21,
+    "edges": 20,
+    "topology": "chain",
+    "current_positives": 25,
+    "future_positives": 16
+  },
+  {
+    "scenario_id": 369,
+    "split": "validation",
+    "services": 13,
+    "edges": 12,
+    "topology": "star",
+    "current_positives": 8,
+    "future_positives": 4
+  },
+  {
+    "scenario_id": 370,
+    "split": "validation",
+    "services": 33,
+    "edges": 32,
+    "topology": "tree",
+    "current_positives": 34,
+    "future_positives": 16
+  },
+  {
+    "scenario_id": 371,
+    "split": "validation",
+    "services": 68,
+    "edges": 131,
+    "topology": "random",
+    "current_positives": 322,
+    "future_positives": 285
+  },
+  {
+    "scenario_id": 372,
+    "split": "validation",
+    "services": 84,
+    "edges": 83,
+    "topology": "chain",
+    "current_positives": 135,
+    "future_positives": 91
+  },
+  {
+    "scenario_id": 373,
+    "split": "validation",
+    "services": 59,
+    "edges": 58,
+    "topology": "star",
+    "current_positives": 67,
+    "future_positives": 25
+  },
+  {
+    "scenario_id": 374,
+    "split": "validation",
+    "services": 77,
+    "edges": 76,
+    "topology": "tree",
+    "current_positives": 0,
+    "future_positives": 0
+  },
+  {
+    "scenario_id": 375,
+    "split": "validation",
+    "services": 21,
+    "edges": 40,
+    "topology": "random",
+    "current_positives": 75,
+    "future_positives": 54
+  },
+  {
+    "scenario_id": 376,
+    "split": "validation",
+    "services": 64,
+    "edges": 63,
+    "topology": "chain",
+    "current_positives": 0,
+    "future_positives": 0
+  },
+  {
+    "scenario_id": 377,
+    "split": "validation",
+    "services": 46,
+    "edges": 45,
+    "topology": "star",
+    "current_positives": 55,
+    "future_positives": 20
+  },
+  {
+    "scenario_id": 378,
+    "split": "validation",
+    "services": 12,
+    "edges": 11,
+    "topology": "tree",
+    "current_positives": 9,
+    "future_positives": 0
+  },
+  {
+    "scenario_id": 379,
+    "split": "validation",
+    "services": 77,
+    "edges": 151,
+    "topology": "random",
+    "current_positives": 0,
+    "future_positives": 0
+  },
+  {
+    "scenario_id": 380,
+    "split": "test",
+    "services": 48,
+    "edges": 47,
+    "topology": "chain",
+    "current_positives": 0,
+    "future_positives": 0
+  },
+  {
+    "scenario_id": 381,
+    "split": "test",
+    "services": 68,
+    "edges": 67,
+    "topology": "star",
+    "current_positives": 0,
+    "future_positives": 0
+  },
+  {
+    "scenario_id": 382,
+    "split": "test",
+    "services": 75,
+    "edges": 74,
+    "topology": "tree",
+    "current_positives": 153,
+    "future_positives": 102
+  },
+  {
+    "scenario_id": 383,
+    "split": "test",
+    "services": 22,
+    "edges": 40,
+    "topology": "random",
+    "current_positives": 0,
+    "future_positives": 0
+  },
+  {
+    "scenario_id": 384,
+    "split": "test",
+    "services": 34,
+    "edges": 91,
+    "topology": "hybrid",
+    "current_positives": 0,
+    "future_positives": 0
+  },
+  {
+    "scenario_id": 385,
+    "split": "test",
+    "services": 74,
+    "edges": 73,
+    "topology": "chain",
+    "current_positives": 111,
+    "future_positives": 76
+  },
+  {
+    "scenario_id": 386,
+    "split": "test",
+    "services": 57,
+    "edges": 56,
+    "topology": "star",
+    "current_positives": 55,
+    "future_positives": 23
+  },
+  {
+    "scenario_id": 387,
+    "split": "test",
+    "services": 39,
+    "edges": 38,
+    "topology": "tree",
+    "current_positives": 46,
+    "future_positives": 18
+  },
+  {
+    "scenario_id": 388,
+    "split": "test",
+    "services": 90,
+    "edges": 176,
+    "topology": "random",
+    "current_positives": 324,
+    "future_positives": 273
+  },
+  {
+    "scenario_id": 389,
+    "split": "test",
+    "services": 39,
+    "edges": 106,
+    "topology": "hybrid",
+    "current_positives": 97,
+    "future_positives": 79
+  },
+  {
+    "scenario_id": 390,
+    "split": "test",
+    "services": 99,
+    "edges": 98,
+    "topology": "chain",
+    "current_positives": 141,
+    "future_positives": 96
+  },
+  {
+    "scenario_id": 391,
+    "split": "test",
+    "services": 79,
+    "edges": 78,
+    "topology": "star",
+    "current_positives": 94,
+    "future_positives": 32
+  },
+  {
+    "scenario_id": 392,
+    "split": "test",
+    "services": 58,
+    "edges": 57,
+    "topology": "tree",
+    "current_positives": 183,
+    "future_positives": 144
+  },
+  {
+    "scenario_id": 393,
+    "split": "test",
+    "services": 74,
+    "edges": 143,
+    "topology": "random",
+    "current_positives": 185,
+    "future_positives": 103
+  },
+  {
+    "scenario_id": 394,
+    "split": "test",
+    "services": 33,
+    "edges": 89,
+    "topology": "hybrid",
+    "current_positives": 249,
+    "future_positives": 248
+  },
+  {
+    "scenario_id": 395,
+    "split": "test",
+    "services": 50,
+    "edges": 49,
+    "topology": "chain",
+    "current_positives": 100,
+    "future_positives": 81
+  },
+  {
+    "scenario_id": 396,
+    "split": "test",
+    "services": 55,
+    "edges": 54,
+    "topology": "star",
+    "current_positives": 64,
+    "future_positives": 25
+  },
+  {
+    "scenario_id": 397,
+    "split": "test",
+    "services": 31,
+    "edges": 30,
+    "topology": "tree",
+    "current_positives": 31,
+    "future_positives": 32
+  },
+  {
+    "scenario_id": 398,
+    "split": "test",
+    "services": 21,
+    "edges": 39,
+    "topology": "random",
+    "current_positives": 27,
+    "future_positives": 12
+  },
+  {
+    "scenario_id": 399,
+    "split": "test",
+    "services": 86,
+    "edges": 250,
+    "topology": "hybrid",
+    "current_positives": 0,
+    "future_positives": 0
+  },
+  {
+    "scenario_id": 400,
+    "split": "test",
+    "services": 38,
+    "edges": 37,
+    "topology": "chain",
+    "current_positives": 67,
+    "future_positives": 43
+  },
+  {
+    "scenario_id": 401,
+    "split": "test",
+    "services": 94,
+    "edges": 93,
+    "topology": "star",
+    "current_positives": 0,
+    "future_positives": 0
+  },
+  {
+    "scenario_id": 402,
+    "split": "test",
+    "services": 17,
+    "edges": 16,
+    "topology": "tree",
+    "current_positives": 65,
+    "future_positives": 64
+  },
+  {
+    "scenario_id": 403,
+    "split": "test",
+    "services": 100,
+    "edges": 198,
+    "topology": "random",
+    "current_positives": 121,
+    "future_positives": 67
+  },
+  {
+    "scenario_id": 404,
+    "split": "test",
+    "services": 49,
+    "edges": 139,
+    "topology": "hybrid",
+    "current_positives": 201,
+    "future_positives": 210
+  },
+  {
+    "scenario_id": 405,
+    "split": "test",
+    "services": 99,
+    "edges": 98,
+    "topology": "chain",
+    "current_positives": 0,
+    "future_positives": 0
+  },
+  {
+    "scenario_id": 406,
+    "split": "test",
+    "services": 42,
+    "edges": 41,
+    "topology": "star",
+    "current_positives": 46,
+    "future_positives": 16
+  },
+  {
+    "scenario_id": 407,
+    "split": "test",
+    "services": 45,
+    "edges": 44,
+    "topology": "tree",
+    "current_positives": 38,
+    "future_positives": 20
+  },
+  {
+    "scenario_id": 408,
+    "split": "test",
+    "services": 38,
+    "edges": 73,
+    "topology": "random",
+    "current_positives": 36,
+    "future_positives": 20
+  },
+  {
+    "scenario_id": 409,
+    "split": "test",
+    "services": 59,
+    "edges": 171,
+    "topology": "hybrid",
+    "current_positives": 344,
+    "future_positives": 405
+  },
+  {
+    "scenario_id": 410,
+    "split": "test",
+    "services": 93,
+    "edges": 92,
+    "topology": "chain",
+    "current_positives": 230,
+    "future_positives": 134
+  },
+  {
+    "scenario_id": 411,
+    "split": "test",
+    "services": 36,
+    "edges": 35,
+    "topology": "star",
+    "current_positives": 44,
+    "future_positives": 15
+  },
+  {
+    "scenario_id": 412,
+    "split": "test",
+    "services": 73,
+    "edges": 72,
+    "topology": "tree",
+    "current_positives": 69,
+    "future_positives": 30
+  },
+  {
+    "scenario_id": 413,
+    "split": "test",
+    "services": 78,
+    "edges": 152,
+    "topology": "random",
+    "current_positives": 206,
+    "future_positives": 207
+  },
+  {
+    "scenario_id": 414,
+    "split": "test",
+    "services": 26,
+    "edges": 70,
+    "topology": "hybrid",
+    "current_positives": 244,
+    "future_positives": 212
+  },
+  {
+    "scenario_id": 415,
+    "split": "test",
+    "services": 56,
+    "edges": 55,
+    "topology": "chain",
+    "current_positives": 112,
+    "future_positives": 84
+  },
+  {
+    "scenario_id": 416,
+    "split": "test",
+    "services": 85,
+    "edges": 84,
+    "topology": "star",
+    "current_positives": 66,
+    "future_positives": 21
+  },
+  {
+    "scenario_id": 417,
+    "split": "test",
+    "services": 32,
+    "edges": 31,
+    "topology": "tree",
+    "current_positives": 0,
+    "future_positives": 0
+  },
+  {
+    "scenario_id": 418,
+    "split": "test",
+    "services": 88,
+    "edges": 170,
+    "topology": "random",
+    "current_positives": 515,
+    "future_positives": 548
+  },
+  {
+    "scenario_id": 419,
+    "split": "test",
+    "services": 54,
+    "edges": 153,
+    "topology": "hybrid",
+    "current_positives": 320,
+    "future_positives": 335
+  },
+  {
+    "scenario_id": 420,
+    "split": "test",
+    "services": 48,
+    "edges": 47,
+    "topology": "chain",
+    "current_positives": 73,
+    "future_positives": 39
+  },
+  {
+    "scenario_id": 421,
+    "split": "test",
+    "services": 48,
+    "edges": 47,
+    "topology": "star",
+    "current_positives": 79,
+    "future_positives": 17
+  },
+  {
+    "scenario_id": 422,
+    "split": "test",
+    "services": 45,
+    "edges": 44,
+    "topology": "tree",
+    "current_positives": 44,
+    "future_positives": 12
+  },
+  {
+    "scenario_id": 423,
+    "split": "test",
+    "services": 75,
+    "edges": 148,
+    "topology": "random",
+    "current_positives": 253,
+    "future_positives": 245
+  },
+  {
+    "scenario_id": 424,
+    "split": "test",
+    "services": 66,
+    "edges": 189,
+    "topology": "hybrid",
+    "current_positives": 851,
+    "future_positives": 971
+  },
+  {
+    "scenario_id": 425,
+    "split": "test",
+    "services": 93,
+    "edges": 92,
+    "topology": "chain",
+    "current_positives": 133,
+    "future_positives": 76
+  },
+  {
+    "scenario_id": 426,
+    "split": "test",
+    "services": 82,
+    "edges": 81,
+    "topology": "star",
+    "current_positives": 0,
+    "future_positives": 0
+  },
+  {
+    "scenario_id": 427,
+    "split": "test",
+    "services": 12,
+    "edges": 11,
+    "topology": "tree",
+    "current_positives": 10,
+    "future_positives": 0
+  },
+  {
+    "scenario_id": 428,
+    "split": "test",
+    "services": 46,
+    "edges": 88,
+    "topology": "random",
+    "current_positives": 160,
+    "future_positives": 167
+  },
+  {
+    "scenario_id": 429,
+    "split": "test",
+    "services": 34,
+    "edges": 99,
+    "topology": "hybrid",
+    "current_positives": 395,
+    "future_positives": 280
+  },
+  {
+    "scenario_id": 430,
+    "split": "test",
+    "services": 90,
+    "edges": 89,
+    "topology": "chain",
+    "current_positives": 123,
+    "future_positives": 69
+  },
+  {
+    "scenario_id": 431,
+    "split": "test",
+    "services": 67,
+    "edges": 66,
+    "topology": "star",
+    "current_positives": 70,
+    "future_positives": 17
+  },
+  {
+    "scenario_id": 432,
+    "split": "test",
+    "services": 27,
+    "edges": 26,
+    "topology": "tree",
+    "current_positives": 28,
+    "future_positives": 0
+  },
+  {
+    "scenario_id": 433,
+    "split": "test",
+    "services": 74,
+    "edges": 145,
+    "topology": "random",
+    "current_positives": 265,
+    "future_positives": 297
+  },
+  {
+    "scenario_id": 434,
+    "split": "test",
+    "services": 83,
+    "edges": 242,
+    "topology": "hybrid",
+    "current_positives": 0,
+    "future_positives": 0
+  },
+  {
+    "scenario_id": 435,
+    "split": "test",
+    "services": 16,
+    "edges": 15,
+    "topology": "chain",
+    "current_positives": 49,
+    "future_positives": 30
+  },
+  {
+    "scenario_id": 436,
+    "split": "test",
+    "services": 78,
+    "edges": 77,
+    "topology": "star",
+    "current_positives": 92,
+    "future_positives": 30
+  },
+  {
+    "scenario_id": 437,
+    "split": "test",
+    "services": 84,
+    "edges": 83,
+    "topology": "tree",
+    "current_positives": 77,
+    "future_positives": 39
+  },
+  {
+    "scenario_id": 438,
+    "split": "test",
+    "services": 18,
+    "edges": 32,
+    "topology": "random",
+    "current_positives": 132,
+    "future_positives": 117
+  },
+  {
+    "scenario_id": 439,
+    "split": "test",
+    "services": 84,
+    "edges": 245,
+    "topology": "hybrid",
+    "current_positives": 1228,
+    "future_positives": 1377
+  },
+  {
+    "scenario_id": 440,
+    "split": "test",
+    "services": 97,
+    "edges": 96,
+    "topology": "chain",
+    "current_positives": 197,
+    "future_positives": 129
+  },
+  {
+    "scenario_id": 441,
+    "split": "test",
+    "services": 65,
+    "edges": 64,
+    "topology": "star",
+    "current_positives": 62,
+    "future_positives": 25
+  },
+  {
+    "scenario_id": 442,
+    "split": "test",
+    "services": 13,
+    "edges": 12,
+    "topology": "tree",
+    "current_positives": 3,
+    "future_positives": 0
+  },
+  {
+    "scenario_id": 443,
+    "split": "test",
+    "services": 67,
+    "edges": 131,
+    "topology": "random",
+    "current_positives": 103,
+    "future_positives": 52
+  },
+  {
+    "scenario_id": 444,
+    "split": "test",
+    "services": 21,
+    "edges": 56,
+    "topology": "hybrid",
+    "current_positives": 0,
+    "future_positives": 0
+  },
+  {
+    "scenario_id": 445,
+    "split": "test",
+    "services": 44,
+    "edges": 43,
+    "topology": "chain",
+    "current_positives": 75,
+    "future_positives": 54
+  },
+  {
+    "scenario_id": 446,
+    "split": "test",
+    "services": 38,
+    "edges": 37,
+    "topology": "star",
+    "current_positives": 39,
+    "future_positives": 12
+  },
+  {
+    "scenario_id": 447,
+    "split": "test",
+    "services": 29,
+    "edges": 28,
+    "topology": "tree",
+    "current_positives": 45,
+    "future_positives": 24
+  },
+  {
+    "scenario_id": 448,
+    "split": "test",
+    "services": 67,
+    "edges": 131,
+    "topology": "random",
+    "current_positives": 241,
+    "future_positives": 214
+  },
+  {
+    "scenario_id": 449,
+    "split": "test",
+    "services": 64,
+    "edges": 179,
+    "topology": "hybrid",
+    "current_positives": 534,
+    "future_positives": 477
+  },
+  {
+    "scenario_id": 450,
+    "split": "test",
+    "services": 21,
+    "edges": 20,
+    "topology": "chain",
+    "current_positives": 27,
+    "future_positives": 18
+  },
+  {
+    "scenario_id": 451,
+    "split": "test",
+    "services": 16,
+    "edges": 15,
+    "topology": "star",
+    "current_positives": 10,
+    "future_positives": 0
+  },
+  {
+    "scenario_id": 452,
+    "split": "test",
+    "services": 70,
+    "edges": 69,
+    "topology": "tree",
+    "current_positives": 0,
+    "future_positives": 0
+  },
+  {
+    "scenario_id": 453,
+    "split": "test",
+    "services": 70,
+    "edges": 137,
+    "topology": "random",
+    "current_positives": 0,
+    "future_positives": 0
+  },
+  {
+    "scenario_id": 454,
+    "split": "test",
+    "services": 16,
+    "edges": 44,
+    "topology": "hybrid",
+    "current_positives": 59,
+    "future_positives": 44
+  },
+  {
+    "scenario_id": 455,
+    "split": "test",
+    "services": 38,
+    "edges": 37,
+    "topology": "chain",
+    "current_positives": 70,
+    "future_positives": 56
+  },
+  {
+    "scenario_id": 456,
+    "split": "test",
+    "services": 71,
+    "edges": 70,
+    "topology": "star",
+    "current_positives": 71,
+    "future_positives": 18
+  },
+  {
+    "scenario_id": 457,
+    "split": "test",
+    "services": 44,
+    "edges": 43,
+    "topology": "tree",
+    "current_positives": 76,
+    "future_positives": 40
+  },
+  {
+    "scenario_id": 458,
+    "split": "test",
+    "services": 98,
+    "edges": 189,
+    "topology": "random",
+    "current_positives": 420,
+    "future_positives": 414
+  },
+  {
+    "scenario_id": 459,
+    "split": "test",
+    "services": 62,
+    "edges": 174,
+    "topology": "hybrid",
+    "current_positives": 934,
+    "future_positives": 990
+  },
+  {
+    "scenario_id": 460,
+    "split": "test",
+    "services": 76,
+    "edges": 75,
+    "topology": "chain",
+    "current_positives": 0,
+    "future_positives": 0
+  },
+  {
+    "scenario_id": 461,
+    "split": "test",
+    "services": 56,
+    "edges": 55,
+    "topology": "star",
+    "current_positives": 61,
+    "future_positives": 20
+  },
+  {
+    "scenario_id": 462,
+    "split": "test",
+    "services": 12,
+    "edges": 11,
+    "topology": "tree",
+    "current_positives": 4,
+    "future_positives": 0
+  },
+  {
+    "scenario_id": 463,
+    "split": "test",
+    "services": 55,
+    "edges": 105,
+    "topology": "random",
+    "current_positives": 142,
+    "future_positives": 122
+  },
+  {
+    "scenario_id": 464,
+    "split": "test",
+    "services": 89,
+    "edges": 259,
+    "topology": "hybrid",
+    "current_positives": 1166,
+    "future_positives": 1265
+  },
+  {
+    "scenario_id": 465,
+    "split": "test",
+    "services": 54,
+    "edges": 53,
+    "topology": "chain",
+    "current_positives": 140,
+    "future_positives": 101
+  },
+  {
+    "scenario_id": 466,
+    "split": "test",
+    "services": 55,
+    "edges": 54,
+    "topology": "star",
+    "current_positives": 77,
+    "future_positives": 27
+  },
+  {
+    "scenario_id": 467,
+    "split": "test",
+    "services": 59,
+    "edges": 58,
+    "topology": "tree",
+    "current_positives": 78,
+    "future_positives": 28
+  },
+  {
+    "scenario_id": 468,
+    "split": "test",
+    "services": 6,
+    "edges": 9,
+    "topology": "random",
+    "current_positives": 6,
+    "future_positives": 0
+  },
+  {
+    "scenario_id": 469,
+    "split": "test",
+    "services": 70,
+    "edges": 201,
+    "topology": "hybrid",
+    "current_positives": 1157,
+    "future_positives": 1195
+  },
+  {
+    "scenario_id": 470,
+    "split": "test",
+    "services": 10,
+    "edges": 9,
+    "topology": "chain",
+    "current_positives": 13,
+    "future_positives": 5
+  },
+  {
+    "scenario_id": 471,
+    "split": "test",
+    "services": 73,
+    "edges": 72,
+    "topology": "star",
+    "current_positives": 96,
+    "future_positives": 36
+  },
+  {
+    "scenario_id": 472,
+    "split": "test",
+    "services": 85,
+    "edges": 84,
+    "topology": "tree",
+    "current_positives": 302,
+    "future_positives": 253
+  },
+  {
+    "scenario_id": 473,
+    "split": "test",
+    "services": 6,
+    "edges": 9,
+    "topology": "random",
+    "current_positives": 5,
+    "future_positives": 0
+  },
+  {
+    "scenario_id": 474,
+    "split": "test",
+    "services": 9,
+    "edges": 23,
+    "topology": "hybrid",
+    "current_positives": 10,
+    "future_positives": 4
+  },
+  {
+    "scenario_id": 475,
+    "split": "test",
+    "services": 44,
+    "edges": 43,
+    "topology": "chain",
+    "current_positives": 0,
+    "future_positives": 0
+  },
+  {
+    "scenario_id": 476,
+    "split": "test",
+    "services": 100,
+    "edges": 99,
+    "topology": "star",
+    "current_positives": 109,
+    "future_positives": 43
+  },
+  {
+    "scenario_id": 477,
+    "split": "test",
+    "services": 7,
+    "edges": 6,
+    "topology": "tree",
+    "current_positives": 12,
+    "future_positives": 4
+  },
+  {
+    "scenario_id": 478,
+    "split": "test",
+    "services": 66,
+    "edges": 128,
+    "topology": "random",
+    "current_positives": 401,
+    "future_positives": 320
+  },
+  {
+    "scenario_id": 479,
+    "split": "test",
+    "services": 7,
+    "edges": 13,
+    "topology": "hybrid",
+    "current_positives": 9,
+    "future_positives": 0
+  }
+]
