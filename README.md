@@ -1164,6 +1164,28 @@ flowchart TD
     I --> J
     J --> K[Cloud Intelligence Dashboard]
 
+
+## 3. System Architecture
+
+```mermaid
+flowchart TD
+    A[Dynamic Cloud Scenario Generation] --> B[Variable-Size Dependency Graphs]
+    A --> C[Synthetic Operational Telemetry]
+    B --> D[Graph and Temporal Dataset]
+    C --> D
+    D --> E[Feature Preprocessing]
+    E --> F[GATv2 Spatial Learning]
+    F --> G[GRU Temporal Learning]
+    G --> H[Current Defect Detection]
+    G --> I[Future Cascade Prediction]
+    H --> J[Independent Evaluation]
+    I --> J
+    J --> K[Cloud Intelligence Dashboard]
+```
+
+
+
+
 ## CloudGraph AI V4.3 — Dashboard Screenshots
 
 ### 1. Dynamic Cloud Intelligence
