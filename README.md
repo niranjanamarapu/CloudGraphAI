@@ -5,20 +5,29 @@
 
 ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
 ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?logo=pytorch&logoColor=white)
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?logo=streamlit&logoColor=white)
-![Machine Learning](https://img.shields.io/badge/Machine-Learning-blue)
+![Next.js](https://img.shields.io/badge/Next.js-000000?logo=nextdotjs&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
 ![Architecture](https://img.shields.io/badge/Architecture-GATv2%20%2B%20GRU-purple)
 ![Version](https://img.shields.io/badge/Version-4.3-green)
 ![Status](https://img.shields.io/badge/Status-Research_Prototype-orange)
-
 
 ---
 
 ## Live Interactive Demo
 
-Explore CloudGraph AI through the interactive dashboard, including custom cloud architectures, dynamic dependency graphs, predictive cascade analysis, and model performance evaluation.
+Explore CloudGraph AI through a publicly deployed web application featuring custom cloud architectures, dynamic dependency graphs, predictive cascade analysis, service-level predictions, and comprehensive model performance evaluation.
 
-**[Launch CloudGraph AI Dashboard](https://cloudgraph-ai.streamlit.app/)**
+**[Launch CloudGraph AI](https://cloud-graph-ai.vercel.app/)**
+
+**[Backend API Documentation](https://cloudgraph-ai-api.onrender.com/docs)**
+
+The application uses a Next.js frontend deployed on Vercel and a FastAPI backend deployed on Render.
+
+The backend performs on-demand inference using trained GATv2 + GRU model weights on dynamically generated synthetic cloud telemetry.
+
+The application does not require users to download datasets, install dependencies, or retrain the model to explore its capabilities.
+
 ---
 
 ## Project Overview
@@ -29,7 +38,9 @@ The framework integrates Graph Neural Networks (GNNs), Graph Attention Networks 
 
 Unlike fixed-size cloud dependency models, CloudGraph AI supports variable-size directed graphs containing between 5 and 100 services across five different network topology families.
 
-The framework includes architectural ablation, independent model evaluation, computational scalability analysis, unseen architecture generalization, and an interactive Streamlit dashboard.
+The framework includes architectural ablation, independent model evaluation, computational scalability analysis, unseen architecture generalization, and a publicly deployed full-stack web application.
+
+The interactive application enables users to generate custom cloud infrastructure configurations and obtain model predictions without repeating the training process.
 
 ---
 
@@ -43,6 +54,8 @@ The framework includes architectural ablation, independent model evaluation, com
 | Unique graph sizes | 96 |
 | Network topology families | 5 |
 | Operational defect categories | 6 |
+| Historical observation window | 6 hours |
+| Future prediction horizon | 4 hours |
 | Independent test graph sequences | 3,900 |
 | Independent test service observations | 212,706 |
 | Current defect detection accuracy | 99.28% |
@@ -83,7 +96,7 @@ CloudGraph AI investigates how graph-based deep learning and temporal intelligen
 ## Key Features
 
 - Multi-label current defect detection.
-- Future cascade prediction.
+- Four-hour future cascade prediction.
 - Dynamic cloud dependency graph modeling.
 - Variable-size architectures containing 5–100 services.
 - Support for 96 distinct service counts.
@@ -96,7 +109,13 @@ CloudGraph AI investigates how graph-based deep learning and temporal intelligen
 - Computational scalability analysis.
 - Unseen topology generalization.
 - Unseen service count evaluation.
-- Interactive Streamlit research dashboard.
+- Custom infrastructure generation.
+- On-demand trained model inference.
+- Interactive hierarchical dependency graphs.
+- Automatic dependency-aware graph layout.
+- Service-level defect and prediction score inspection.
+- Publicly deployed Next.js frontend.
+- FastAPI-based model inference backend.
 
 ---
 
@@ -110,6 +129,7 @@ CloudGraph AI investigates how graph-based deep learning and temporal intelligen
 6. Evaluate performance across multiple network topologies.
 7. Measure computational scalability.
 8. Evaluate generalization to unseen cloud architectures.
+9. Enable interactive infrastructure simulation and trained model inference through a publicly accessible application.
 
 ---
 
@@ -128,7 +148,9 @@ flowchart TD
     G --> I["Future Cascade Prediction"]
     H --> J["Independent Evaluation"]
     I --> J
-    J --> K["Cloud Intelligence Dashboard"]
+    J --> K["Trained Model and Evaluation Results"]
+    K --> L["FastAPI Inference Backend"]
+    L --> M["Next.js Web Application"]
 ```
 
 ---
@@ -178,16 +200,37 @@ CloudGraph AI uses synthetically generated operational telemetry and fault propa
 | Dataset Property | Value |
 |---|---:|
 | Total scenarios | 480 |
+| Training scenarios | 300 |
+| Validation scenarios | 80 |
+| Independent test scenarios | 100 |
 | Minimum services | 5 |
 | Maximum services | 100 |
 | Unique service counts | 96 |
 | Topology families | 5 |
+| Simulation duration | 48 hours |
 | Input features | 16 |
 | Historical window | 6 hours |
+| Prediction horizon | 4 hours |
 | Defect categories | 6 |
 | Future positive labels across dataset splits | 32,109 |
 
 Training, validation, and testing are separated at the scenario level.
+
+### Operational Telemetry Features
+
+| Feature | Description |
+|---|---|
+| CPU Utilization | Computational resource usage |
+| Request Volume | Number of incoming service requests |
+| Latency | Service response time |
+| Error Rate | Frequency of operational errors |
+| Availability | Operational service availability |
+| Payload Validity | Validity of transmitted data |
+| Payload Age | Freshness of transmitted data |
+| Operational Cost | Synthetic service operating cost |
+| Service Identity | Eight one-hot encoded service identity features |
+
+The eight operational features and eight service identity features form a 16-dimensional input representation for each service.
 
 ### Supported Network Topologies
 
@@ -218,6 +261,21 @@ The multi-label framework allows multiple defect categories to be associated wit
 
 ## Model Architecture
 
+The proposed architecture combines graph attention-based spatial learning and recurrent temporal learning.
+
+```mermaid
+flowchart TD
+    A["16-Dimensional Service Features"] --> B["Feature Projection"]
+    B --> C["GATv2 Layer 1"]
+    C --> D["GATv2 Layer 2"]
+    D --> E["GRU Temporal Encoder"]
+    E --> F["Current Defect Prediction Head"]
+    E --> G["Future Cascade Prediction Head"]
+    F --> G
+    F --> H["Six Current Defect Outputs"]
+    G --> I["Six Future Cascade Outputs"]
+```
+
 ### Graph Attention Network — GATv2
 
 GATv2 learns spatial relationships between interconnected cloud services.
@@ -239,6 +297,8 @@ The framework supports two prediction tasks:
 1. Current multi-label defect detection.
 2. Future multi-label cascade prediction.
 
+The future prediction head incorporates the learned temporal representation and current defect prediction scores.
+
 The architecture supports variable-size dependency graphs without requiring a separate model for each service count.
 
 ### Dynamic Model Configuration
@@ -248,12 +308,21 @@ The architecture supports variable-size dependency graphs without requiring a se
 | Graph architecture | GATv2 |
 | Temporal architecture | GRU |
 | Input features | 16 |
+| Hidden dimension | 32 |
+| Graph attention layers | 2 |
+| Attention heads | 4 |
 | Historical window | 6 hours |
+| Prediction horizon | 4 hours |
 | Defect categories | 6 |
 | Supported service counts | 5–100 |
 | Trainable parameters | 14,060 |
+| Optimizer | AdamW |
+| Learning rate | 0.001 |
 | Training epochs | 20 |
 | Best validation epoch | 20 |
+| Classification strategy | Multi-label classification |
+| Learning strategy | Multi-task learning |
+| Threshold selection | Validation-based per-defect thresholds |
 
 ---
 
@@ -341,6 +410,10 @@ The trained dynamic model was evaluated on held-out synthetic scenarios without 
 | F1 Score | 63.86% | 44.50% |
 | Average Precision | 66.33% | 38.46% |
 
+Precision, recall, F1 score, and average precision are macro-averaged across defect categories.
+
+Accuracy is calculated across flattened binary label decisions.
+
 ### All-Negative Baseline Comparison
 
 | Task | Model Accuracy | All-Negative Accuracy |
@@ -408,7 +481,7 @@ The dynamic model is evaluated across different service count ranges.
 
 Reported execution times represent average batched model forward time on CPU.
 
-These measurements exclude preprocessing, network communication, dashboard rendering, and deployment overhead.
+These measurements exclude preprocessing, network communication, frontend rendering, and deployment overhead.
 
 ---
 
@@ -428,6 +501,8 @@ These results demonstrate preliminary generalization within the synthetic benchm
 
 The unseen service count evaluation contains only four scenarios and requires further validation.
 
+The evaluation groups may overlap.
+
 ---
 
 ## Research Contributions
@@ -441,9 +516,150 @@ The unseen service count evaluation contains only four scenarios and requires fu
 - Independent unseen-topology evaluation.
 - Unseen service count evaluation.
 - Computational scalability benchmarking.
-- Interactive cloud intelligence visualization.
+- Dynamic infrastructure generation and on-demand model inference.
+- Interactive cloud intelligence visualization through a publicly deployed full-stack application.
 
 The research contribution is the integration and evaluation of these capabilities rather than a claim that individual techniques are entirely new.
+
+---
+
+## Full-Stack Application Architecture
+
+CloudGraph AI uses a decoupled frontend and backend architecture.
+
+The frontend provides infrastructure configuration, interactive graph visualization, and research analytics.
+
+The backend handles synthetic infrastructure generation, feature preprocessing, trained model inference, and prediction response generation.
+
+```mermaid
+flowchart TD
+    A["User Browser"] --> B["Next.js Frontend - Vercel"]
+    B -->|"HTTPS POST Request"| C["FastAPI Backend - Render"]
+    C --> D["Dynamic Infrastructure Generator"]
+    D --> E["Synthetic Operational Telemetry"]
+    E --> F["Feature Preprocessing"]
+    F --> G["Trained GATv2 + GRU Model"]
+    G --> H["Current Defect Predictions"]
+    G --> I["Future Cascade Predictions"]
+    H --> J["JSON Prediction Response"]
+    I --> J
+    J --> B
+    B --> K["Interactive Dependency Graph"]
+    B --> L["Service-Level Prediction Analysis"]
+```
+
+### Deployment Configuration
+
+| Component | Configuration |
+|---|---|
+| Frontend | Next.js |
+| Frontend language | TypeScript |
+| User interface styling | Tailwind CSS |
+| Backend | FastAPI |
+| API server | Uvicorn |
+| Model inference | PyTorch and PyTorch Geometric |
+| Graph generation | NetworkX |
+| Interactive graph visualization | React Flow |
+| Hierarchical graph layout | Dagre |
+| Research charts | Recharts |
+| Frontend hosting | Vercel |
+| Backend hosting | Render |
+| Communication | HTTPS REST API |
+| Data source | Synthetic cloud telemetry |
+| Historical window | 6 hours |
+| Prediction horizon | 4 hours |
+| Supported services | 5–100 |
+
+### Dynamic Infrastructure Configuration
+
+Users can configure custom infrastructure scenarios using the following parameters.
+
+| Parameter | Supported Configuration |
+|---|---|
+| Number of services | 5–100 |
+| Network topology | Chain, Tree, Star, Random, Hybrid |
+| Simulation seed | 0–999999 |
+| Observation hour | 5–43 |
+
+The backend generates the corresponding synthetic infrastructure and operational telemetry.
+
+The trained model then performs current defect detection and future cascade prediction without retraining.
+
+### Interactive Dependency Visualization
+
+The dependency graph automatically arranges cloud services according to their directed relationships.
+
+The visualization supports service selection, graph navigation, zooming, and individual prediction inspection.
+
+| Node Color | Interpretation |
+|---|---|
+| Red | One or more current defects predicted |
+| Orange | Future cascade predicted without a current defect |
+| Green | No current or future defect predicted |
+
+Graph colors represent trained model predictions on synthetic telemetry rather than synthetic ground-truth labels.
+
+Current and future affected-service counts may overlap.
+
+Service-level model scores are not calibrated probabilities.
+
+---
+
+## Public API
+
+The inference backend is publicly accessible at:
+
+https://cloudgraph-ai-api.onrender.com/
+
+Interactive API documentation:
+
+https://cloudgraph-ai-api.onrender.com/docs
+
+### Available Endpoints
+
+| Method | Endpoint | Description |
+|---|---|---|
+| GET | / | API information |
+| GET | /health | Backend health status |
+| GET | /docs | Interactive API documentation |
+| POST | /predict | Dynamic infrastructure generation and model inference |
+
+### Example Prediction Request
+
+Send a POST request to:
+
+https://cloudgraph-ai-api.onrender.com/predict
+
+```json
+{
+  "services": 8,
+  "topology": "chain",
+  "seed": 42,
+  "hour": 20
+}
+```
+
+### Prediction Response
+
+The API returns:
+
+- Number of infrastructure services.
+- Selected network topology.
+- Number of dependency relationships.
+- Simulation seed and observation hour.
+- Prediction horizon.
+- Number of services with predicted current defects.
+- Number of services with predicted future cascades.
+- Number of services without predicted defects.
+- Service-level current defect predictions.
+- Service-level future cascade predictions.
+- Service-level model scores.
+- Infrastructure graph nodes.
+- Directed dependency edges.
+
+The backend loads existing trained model weights and normalization parameters.
+
+No model retraining is required for individual prediction requests.
 
 ---
 
@@ -451,7 +667,7 @@ The research contribution is the integration and evaluation of these capabilitie
 
 | Technology | Purpose |
 |---|---|
-| Python | Core implementation |
+| Python | Core machine learning implementation |
 | Pandas | Data processing |
 | NumPy | Numerical computation |
 | Scikit-learn | Evaluation and preprocessing |
@@ -459,11 +675,22 @@ The research contribution is the integration and evaluation of these capabilitie
 | PyTorch Geometric | Graph Neural Networks |
 | GATv2 | Graph attention learning |
 | GRU | Temporal sequence learning |
-| NetworkX | Graph representation |
-| Matplotlib | Graph and performance visualization |
-| Streamlit | Interactive dashboard |
+| NetworkX | Graph representation and generation |
+| Matplotlib | Experimental visualization |
+| Next.js | Frontend web application |
+| React | Interactive user interface |
+| TypeScript | Frontend development |
+| Tailwind CSS | User interface styling |
+| React Flow | Interactive dependency visualization |
+| Dagre | Hierarchical graph layout |
+| Recharts | Research data visualization |
+| FastAPI | Backend model inference API |
+| Uvicorn | API server |
+| Vercel | Frontend deployment |
+| Render | Backend deployment |
 | Git | Version control |
 | Git LFS | Repository large-file management |
+| GitHub | Source code and research documentation |
 
 ---
 
@@ -471,6 +698,24 @@ The research contribution is the integration and evaluation of these capabilitie
 
 ```text
 CloudGraphAI/
+│
+├── frontend/
+│   ├── src/
+│   │   └── app/
+│   │       ├── page.tsx
+│   │       ├── DependencyGraph.tsx
+│   │       ├── layout.tsx
+│   │       └── globals.css
+│   ├── public/
+│   ├── package.json
+│   ├── package-lock.json
+│   ├── next.config.ts
+│   └── tsconfig.json
+│
+├── deployment/
+│   ├── api.py
+│   ├── custom_generator.py
+│   └── custom_inference.py
 │
 ├── data/
 │   └── v43/
@@ -487,36 +732,44 @@ CloudGraphAI/
 │       │   └── seed_42/
 │       │       └── ablation_comparison.csv
 │       ├── dynamic/
+│       │   ├── best_model.pth
+│       │   └── normalization.npz
 │       └── dynamic_test/
 │           ├── test_summary.json
 │           ├── topology_comparison.csv
 │           ├── scalability_comparison.csv
 │           └── generalization_comparison.csv
 │
-├── screenshots_v43/
-│
-├── app_v43.py
 ├── generate_dynamic_dataset_v43.py
 ├── train_ablation_v43.py
 ├── train_dynamic_v43.py
 ├── evaluate_dynamic_v43.py
-├── requirements.txt
+├── requirements-api.txt
+├── render.yaml
 ├── .gitignore
 ├── .gitattributes
 └── README.md
 ```
 
-The structure highlights the principal final-version implementation files and experimental outputs.
+The structure highlights the principal final-version implementation files, deployment components, trained model artifacts, and experimental outputs.
 
-Additional development files may be retained in the repository for reproducibility.
+Additional historical development files may be retained in the repository for reproducibility.
 
 ---
 
 ## Installation and Execution
 
+The publicly deployed application can be accessed directly without local installation:
+
+https://cloud-graph-ai.vercel.app/
+
+The following instructions are provided for developers and researchers who wish to execute the application locally.
+
 ### Prerequisites
 
 - Python 3.10
+- Node.js compatible with the frontend's Next.js version
+- npm
 - Git
 - Git LFS
 
@@ -535,29 +788,104 @@ git lfs pull
 python -m venv venv
 ```
 
-### Step 3: Install Dependencies
+### Step 3: Install Backend Dependencies
 
 ```powershell
-.\venv\Scripts\python.exe -m pip install -r requirements.txt
+.\venv\Scripts\python.exe -m pip install -r requirements-api.txt
 ```
 
-### Step 4: Launch CloudGraph AI
+### Step 4: Start the FastAPI Backend
 
 ```powershell
-.\venv\Scripts\python.exe -m streamlit run app_v43.py --server.port 8504
+.\venv\Scripts\python.exe -m uvicorn deployment.api:app --host 127.0.0.1 --port 8000
 ```
 
-### Step 5: Open the Dashboard
+Local API documentation:
 
-Open the following address in your browser:
+http://127.0.0.1:8000/docs
 
-http://localhost:8504
+Backend health endpoint:
 
-The dashboard uses saved synthetic evaluation outputs.
+http://127.0.0.1:8000/health
 
-No paid cloud service or external paid API is required.
+Keep the backend terminal running.
+
+### Step 5: Install Frontend Dependencies
+
+Open a separate terminal from the project directory.
+
+```powershell
+cd frontend
+npm.cmd install
+```
+
+### Step 6: Start the Next.js Frontend
+
+```powershell
+npm.cmd run dev
+```
+
+### Step 7: Open the Application
+
+http://localhost:3000
+
+The frontend connects to the local Python API by default.
+
+The trained model checkpoint and normalization parameters must be available in their expected repository locations.
 
 A clean-clone installation has not been independently verified.
+
+---
+
+## Cloud Deployment
+
+### Frontend Deployment
+
+The frontend is deployed on Vercel using the Next.js framework.
+
+| Configuration | Value |
+|---|---|
+| Framework | Next.js |
+| Root directory | frontend |
+| Hosting platform | Vercel |
+| Deployment environment | Production |
+| Live application | https://cloud-graph-ai.vercel.app/ |
+
+The following environment variable connects the frontend to the deployed backend.
+
+```env
+NEXT_PUBLIC_API_URL=https://cloudgraph-ai-api.onrender.com
+```
+
+### Backend Deployment
+
+The backend is deployed on Render as a Python web service.
+
+| Configuration | Value |
+|---|---|
+| Framework | FastAPI |
+| Runtime | Python 3.10 |
+| Hosting platform | Render |
+| Dependency file | requirements-api.txt |
+| Deployment configuration | render.yaml |
+| Health endpoint | /health |
+| Public backend | https://cloudgraph-ai-api.onrender.com/ |
+
+Backend build command:
+
+```bash
+pip install -r requirements-api.txt
+```
+
+Backend start command:
+
+```bash
+python -m uvicorn deployment.api:app --host 0.0.0.0 --port $PORT
+```
+
+The current deployment uses free hosting plans.
+
+Backend cold-start delays and hosting resource limitations may apply.
 
 ---
 
@@ -569,9 +897,37 @@ The repository includes scripts for:
 - Architectural ablation experiments.
 - Dynamic graph model training.
 - Independent dynamic model evaluation.
-- Interactive dashboard visualization.
+- Custom infrastructure generation.
+- Trained model inference.
+- Interactive dependency graph visualization.
 
-The trained model and saved evaluation results allow the dashboard to be launched without repeating the training process.
+### Principal Research Scripts
+
+| File | Purpose |
+|---|---|
+| generate_dynamic_dataset_v43.py | Generate dynamic synthetic infrastructure datasets |
+| train_ablation_v43.py | Train and compare ablation architectures |
+| train_dynamic_v43.py | Train the final dynamic GATv2 + GRU model |
+| evaluate_dynamic_v43.py | Evaluate the trained model on independent scenarios |
+| deployment/custom_generator.py | Generate custom infrastructure scenarios |
+| deployment/custom_inference.py | Load trained weights and perform model inference |
+| deployment/api.py | Expose model inference through a REST API |
+
+### Preserved Model Artifacts
+
+| Artifact | Purpose |
+|---|---|
+| best_model.pth | Trained dynamic model checkpoint |
+| normalization.npz | Training-derived feature normalization parameters |
+| ablation_comparison.csv | Architectural ablation results |
+| test_summary.json | Independent model evaluation summary |
+| topology_comparison.csv | Topology-wise evaluation results |
+| scalability_comparison.csv | Infrastructure scalability results |
+| generalization_comparison.csv | Unseen architecture evaluation results |
+
+The trained model and saved evaluation results allow the application to be launched without repeating the training process.
+
+The research analytics use saved experimental results, while custom infrastructure predictions are generated through on-demand backend inference.
 
 ---
 
@@ -588,6 +944,9 @@ The trained model and saved evaluation results allow the dashboard to be launche
 - Class imbalance is explicitly acknowledged.
 - Experimental limitations are clearly documented.
 - Synthetic evaluation is distinguished from real-world validation.
+- Deployment inference uses existing trained model weights.
+- Interactive prediction results are distinguished from saved experimental evaluation results.
+- Computational model forward time is distinguished from end-to-end application response time.
 
 ---
 
@@ -602,10 +961,13 @@ The trained model and saved evaluation results allow the dashboard to be launche
 - The additional contribution of GRU over GATv2 remains inconclusive.
 - Unseen service count evaluation contains only four scenarios.
 - Scalability beyond 100 services has not been established.
-- Dashboard graph colors represent synthetic ground-truth labels.
-- Multi-series dashboard charts should not be interpreted as summed performance scores.
-- The dashboard displays saved evaluation outputs rather than live cloud inference.
+- Interactive dependency graph predictions are based on synthetic telemetry rather than live production cloud data.
+- Model prediction scores are not calibrated probabilities.
+- Multi-series research charts should not be interpreted as summed performance scores.
 - Reported computational times exclude end-to-end deployment overhead.
+- Free-tier backend hosting may introduce cold-start delays and resource limitations.
+- Maximum-size inference performance on the publicly hosted backend requires further verification.
+- The public inference API is intended for research demonstration and has not undergone production-level security or load testing.
 - The framework is a research prototype and is not production-ready.
 
 ---
@@ -614,17 +976,20 @@ The trained model and saved evaluation results allow the dashboard to be launche
 
 - Integration with real-world cloud monitoring platforms.
 - Automatic dependency graph construction from live telemetry.
-- Real-time graph inference and operational defect detection.
+- Real-time graph inference using production cloud telemetry.
 - Improved rare-event cascade prediction.
 - Improved precision and recall.
 - Additional classical machine learning baselines.
 - Multi-seed independent ablation experiments.
 - Larger and more complex cloud architectures.
 - Adaptive graph learning.
+- Explainable graph-based root cause identification.
+- Prediction score calibration.
 - Integration with cloud cost management platforms.
 - Integration of predictive payload protection.
 - Automated preventive intervention recommendations.
 - Production-level scalability and performance testing.
+- Production-grade API security and access management.
 - Evaluation using real distributed-system telemetry.
 
 ---
@@ -643,6 +1008,8 @@ The framework achieves a current defect detection F1 score of 63.86% and a futur
 
 The scalability and unseen-architecture evaluations provide preliminary evidence of the framework's ability to process heterogeneous cloud dependency structures.
 
+The publicly deployed Next.js and FastAPI application extends the research framework into an interactive platform capable of custom infrastructure generation, trained model inference, and dependency-aware prediction visualization.
+
 CloudGraph AI provides a research foundation for predictive cloud reliability, dynamic dependency intelligence, operational defect detection, and future cascade analysis.
 
 ---
@@ -655,8 +1022,10 @@ GitHub: https://github.com/niranjanamarapu
 
 Repository: https://github.com/niranjanamarapu/CloudGraphAI
 
+Live Application: https://cloud-graph-ai.vercel.app/
+
+API Documentation: https://cloudgraph-ai-api.onrender.com/docs
+
 ---
 
 CloudGraph AI | Graph Neural Networks | GATv2 | GRU | Machine Learning | Cloud Intelligence | AIOps | Predictive Analytics | Dynamic Graph Learning
-
-
