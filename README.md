@@ -1,4 +1,4 @@
-
+﻿
 # CloudGraph AI
 
 ### Dynamic Cloud Defect Detection and Predictive Cascade Intelligence Using Graph Neural Networks
@@ -11,6 +11,14 @@
 ![Version](https://img.shields.io/badge/Version-4.3-green)
 ![Status](https://img.shields.io/badge/Status-Research_Prototype-orange)
 
+
+---
+
+## Live Interactive Demo
+
+Explore CloudGraph AI through the interactive dashboard, including custom cloud architectures, dynamic dependency graphs, predictive cascade analysis, and model performance evaluation.
+
+**[Launch CloudGraph AI Dashboard](https://cloudgraph-ai.streamlit.app/)**
 ---
 
 ## Project Overview
