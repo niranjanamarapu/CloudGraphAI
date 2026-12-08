@@ -7,6 +7,9 @@ import networkx as nx
 import numpy as np
 import matplotlib.pyplot as plt
 
+from custom_generator import simulate
+from custom_inference import load_model, predict_scenario
+
 st.set_page_config(
     page_title="CloudGraph AI V4.3",
     page_icon="☁️",
@@ -177,128 +180,175 @@ if page == "Cloud Intelligence":
 # PAGE 2 - ABLATION
 # ==========================================
 
-elif page == "GNN Ablation Study":
-
-    st.header("GNN Contribution Analysis")
-
-    st.caption(
-        "Validation results from a controlled "
-        "single-seed architectural comparison."
-    )
-
-    st.dataframe(ablation, width="stretch")
-
-    st.subheader("F1 Score Comparison")
-
-    st.bar_chart(
-        ablation.set_index("model")[
-            ["current_f1", "future_f1"]
-        ]
-    )
-
-    st.subheader("Average Precision Comparison")
-
-    st.bar_chart(
-        ablation.set_index("model")[
-            ["current_ap", "future_ap"]
-        ]
-    )
-
-    st.subheader("Model Complexity")
-
-    st.bar_chart(
-        ablation.set_index("model")[
-            "parameters"
-        ]
-    )
-
-    st.subheader("Training Duration")
-
-    st.bar_chart(
-        ablation.set_index("model")[
-            "training_seconds"
-        ]
-    )
-
-    st.info(
-        "Graph-based models substantially outperform "
-        "graph-free models in cascade prediction on validation. "
-        "The additional benefit of GRU over GATv2 alone "
-        "remains inconclusive."
-    )
-
-
-# ==========================================
-# PAGE 3 - DYNAMIC GRAPH
-# ==========================================
-
 elif page == "Dynamic Dependency Graph":
 
-    st.header("Variable-Size Cloud Dependency Graph")
+    st.header("Dynamic Cloud Dependency Graph")
 
-    split = st.selectbox(
-        "Dataset",
-        ["test", "validation", "train"]
+    mode = st.radio(
+        "Simulation Mode",
+        ["Custom Simulation", "Existing Benchmark"],
+        horizontal=True
     )
 
-    available = scenarios[
-        scenarios["split"] == split
-    ]
+    if mode == "Custom Simulation":
 
-    topology_name = st.selectbox(
-        "Topology",
-        sorted(available["topology"].unique())
-    )
+        st.subheader("Configure Your Cloud Architecture")
 
-    available = available[
-        available["topology"] == topology_name
-    ]
+        a, b, c = st.columns(3)
 
-    service_count = st.selectbox(
-        "Number of services",
-        sorted(available["services"].unique())
-    )
+        with a:
+            service_count = int(st.number_input(
+                "Number of services",
+                min_value=5,
+                max_value=100,
+                value=8,
+                step=1
+            ))
 
-    available = available[
-        available["services"] == service_count
-    ]
+        with b:
+            topology_name = st.selectbox(
+                "Network Topology",
+                ["chain", "tree", "star", "random", "hybrid"]
+            )
 
-    sid = st.selectbox(
-        "Scenario ID",
-        available["scenario_id"].tolist()
-    )
+        with c:
+            seed = int(st.number_input(
+                "Simulation Seed",
+                min_value=0,
+                max_value=999999,
+                value=42,
+                step=1
+            ))
 
-    path = (
-        DATA / split / f"scenario_{sid}.npz"
-    )
+        @st.cache_data
+        def generate_custom(n, topology, seed):
+            return simulate(
+                n,
+                topology,
+                np.random.default_rng(seed)
+            )
 
-    with np.load(path) as d:
+        data = generate_custom(
+            service_count,
+            topology_name,
+            seed
+        )
 
-        edges = d["edge_index"]
-        service_types = d["service_types"]
-        current = d["current"]
-        future = d["future"]
-        anchors = d["anchors"]
+        hour = st.select_slider(
+            "Simulation Hour",
+            options=data["anchors"].tolist(),
+            value=20
+        )
 
-    hour = st.select_slider(
-        "Simulation Hour",
-        options=anchors.tolist()
-    )
+        @st.cache_resource
+        def get_model_resources():
+            return load_model()
 
-    position = int(
-        np.where(anchors == hour)[0][0]
-    )
+        with st.spinner("Running GATv2 + GRU inference..."):
+
+            resources = get_model_resources()
+
+            result = predict_scenario(
+                data,
+                hour,
+                resources
+            )
+
+        edges = data["edge_index"]
+        service_types = data["service_types"]
+
+        current_predictions = result["current_predictions"]
+        future_predictions = result["future_predictions"]
+
+        current_active = current_predictions.any(axis=1)
+        future_active = future_predictions.any(axis=1)
+
+        current_scores = result["current_scores"]
+        future_scores = result["future_scores"]
+
+        st.success(
+            f"Model inference completed for "
+            f"{service_count} cloud services."
+        )
+
+        st.caption(
+            "Predictions generated using the trained "
+            "GATv2 + GRU model and synthetic telemetry."
+        )
+
+    else:
+
+        split = st.selectbox(
+            "Dataset",
+            ["test", "validation", "train"]
+        )
+
+        available = scenarios[
+            scenarios["split"] == split
+        ]
+
+        topology_name = st.selectbox(
+            "Topology",
+            sorted(available["topology"].unique())
+        )
+
+        available = available[
+            available["topology"] == topology_name
+        ]
+
+        service_count = int(st.selectbox(
+            "Number of services",
+            sorted(available["services"].unique())
+        ))
+
+        available = available[
+            available["services"] == service_count
+        ]
+
+        sid = st.selectbox(
+            "Scenario ID",
+            available["scenario_id"].tolist()
+        )
+
+        path = DATA / split / f"scenario_{sid}.npz"
+
+        with np.load(path) as d:
+
+            edges = d["edge_index"]
+            service_types = d["service_types"]
+            current = d["current"]
+            future = d["future"]
+            anchors = d["anchors"]
+
+        hour = st.select_slider(
+            "Simulation Hour",
+            options=anchors.tolist()
+        )
+
+        position = int(
+            np.where(anchors == hour)[0][0]
+        )
+
+        current_active = current[position].any(axis=1)
+        future_active = future[position].any(axis=1)
+
+        current_predictions = current[position].astype(bool)
+        future_predictions = future[position].astype(bool)
+
+        st.warning(
+            "Benchmark mode displays synthetic "
+            "ground-truth labels."
+        )
+
+    # ==========================================
+    # GRAPH VISUALIZATION
+    # ==========================================
 
     graph = nx.DiGraph()
 
-    graph.add_nodes_from(
-        range(int(service_count))
-    )
+    graph.add_nodes_from(range(service_count))
 
     graph.add_edges_from(edges.T.tolist())
-
-    current_active = current[position].any(axis=1)
-    future_active = future[position].any(axis=1)
 
     colors = [
         "#ef4444" if current_active[i]
@@ -309,15 +359,31 @@ elif page == "Dynamic Dependency Graph":
 
     a, b, c, d = st.columns(4)
 
-    a.metric("Services", graph.number_of_nodes())
-    b.metric("Dependencies", graph.number_of_edges())
-    c.metric("Current Defects", int(current_active.sum()))
-    d.metric("Future Cascades", int(future_active.sum()))
+    a.metric(
+        "Services",
+        graph.number_of_nodes()
+    )
+
+    b.metric(
+        "Dependencies",
+        graph.number_of_edges()
+    )
+
+    c.metric(
+        "Current Defects",
+        int(current_active.sum())
+    )
+
+    d.metric(
+        "Future Cascades",
+        int(future_active.sum())
+    )
 
     fig, ax = plt.subplots(figsize=(12, 8))
 
     pos = nx.spring_layout(
-        graph, seed=42
+        graph,
+        seed=42
     )
 
     nx.draw_networkx(
@@ -325,10 +391,10 @@ elif page == "Dynamic Dependency Graph":
         pos,
         ax=ax,
         node_color=colors,
-        node_size=350 if service_count < 30 else 130,
-        font_size=7,
+        node_size=450 if service_count < 30 else 150,
+        font_size=8,
         arrows=True,
-        arrowsize=10,
+        arrowsize=12,
         edge_color="#94a3b8",
         with_labels=service_count <= 50
     )
@@ -336,30 +402,73 @@ elif page == "Dynamic Dependency Graph":
     ax.axis("off")
 
     st.pyplot(fig)
+
     plt.close(fig)
 
     st.markdown(
-        "🟢 Normal | 🔴 Current defect | "
+        "🟢 No detected defect or cascade | "
+        "🔴 Current defect | "
         "🟠 Future cascade"
     )
 
-    st.warning(
-        "Graph colors represent synthetic ground-truth "
-        "labels, not live model predictions."
-    )
+    # ==========================================
+    # SERVICE LEVEL ANALYSIS
+    # ==========================================
+
+    st.subheader("Service-Level Intelligence")
+
+    defects = config["defects"]
+
+    table = pd.DataFrame({
+
+        "Service ID": range(service_count),
+
+        "Service Type": [
+            config["service_types"][int(i)]
+            for i in service_types
+        ],
+
+        "Current Defects": [
+            ", ".join(
+                defects[j]
+                for j in range(len(defects))
+                if current_predictions[i, j]
+            ) or "None"
+            for i in range(service_count)
+        ],
+
+        "Future Cascades": [
+            ", ".join(
+                defects[j]
+                for j in range(len(defects))
+                if future_predictions[i, j]
+            ) or "None"
+            for i in range(service_count)
+        ]
+    })
+
+    if mode == "Custom Simulation":
+
+        table["Maximum Current Score"] = (
+            current_scores.max(axis=1) * 100
+        ).round(2)
+
+        table["Maximum Future Score"] = (
+            future_scores.max(axis=1) * 100
+        ).round(2)
 
     st.dataframe(
-        pd.DataFrame({
-            "Service ID": range(service_count),
-            "Service Type": [
-                config["service_types"][int(i)]
-                for i in service_types
-            ],
-            "Current Defect": current_active,
-            "Future Cascade": future_active
-        }),
+        table,
         width="stretch"
     )
+
+    if mode == "Custom Simulation":
+
+        st.info(
+            "Future predictions cover the next four hours. "
+            "Model scores are not calibrated probabilities. "
+            "This simulation uses synthetic telemetry."
+        )
 
 
 # ==========================================
