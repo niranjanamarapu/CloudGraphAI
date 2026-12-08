@@ -1,8 +1,10 @@
+
 # CloudGraph AI
 
 ### Dynamic Cloud Defect Detection and Predictive Cascade Intelligence Using Graph Neural Networks
 
 **Latest Version: V4.3**
+
 ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
 ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?logo=pytorch&logoColor=white)
 ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?logo=streamlit&logoColor=white)
@@ -15,29 +17,46 @@
 
 ## Project Overview
 
-CloudGraph AI V4.3 is a research prototype for current multi-label cloud defect detection and future cascade prediction using GATv2 and GRU. It models variable-size directed service dependency graphs and evaluates generalization across synthetic cloud architectures. The original V3.0 cost intelligence implementation is documented separately below.
+CloudGraph AI is a predictive cloud intelligence research framework designed to detect current operational defects and predict future cascading failures across interconnected cloud services.
 
-## V4.3 Key Features
+The framework integrates Graph Neural Networks (GNNs), Graph Attention Networks (GATv2), and Gated Recurrent Units (GRUs) to learn spatial dependencies and temporal patterns within cloud infrastructure.
 
-- Variable-size graphs with 5–100 services and 96 distinct service counts.
-- Five topology families: chain, tree, star, random and hybrid.
-- Architectural ablation against graph-free neural models.
-- Independent synthetic evaluation, scalability and unseen-architecture analysis.
-- Streamlit dashboard displaying saved evaluation results.
+CloudGraph AI V4.3 supports variable-size directed service dependency graphs, multiple network topologies, architectural ablation, scalability analysis, and unseen-architecture generalization.
 
-## 2. Research Objectives
+The original V3.0 cost intelligence implementation is documented separately below.
 
-- Establish the contribution of graph-based learning
-  through architectural ablation.
+---
+
+## Key Features
+
+- Multi-label cloud defect detection.
+- Future cascade prediction.
+- Variable-size cloud dependency graphs.
+- Support for 5–100 cloud services.
+- 96 distinct service counts.
+- Five different network topologies.
+- Graph attention-based dependency learning.
+- GRU-based temporal learning.
+- Architectural ablation study.
+- Independent model evaluation.
+- Computational scalability analysis.
+- Unseen architecture generalization.
+- Interactive Streamlit dashboard.
+
+---
+
+## Research Objectives
+
+- Establish the contribution of graph-based learning through architectural ablation.
 - Remove the fixed five-service architecture limitation.
 - Support heterogeneous cloud dependency topologies.
 - Evaluate generalization to unseen architectures.
 - Measure computational scalability.
-- Predict cascading defects using historical telemetry
-  and service dependency relationships.
+- Predict cascading defects using historical telemetry and service dependency relationships.
 
+---
 
-## 3. System Architecture
+## System Architecture
 
 ```mermaid
 flowchart TD
@@ -55,20 +74,83 @@ flowchart TD
     J --> K[Cloud Intelligence Dashboard]
 ```
 
-## 4. Dynamic Dataset
+---
 
-| Property | Value |
+## Dynamic Dataset
+
+The framework uses synthetically generated operational telemetry and fault propagation scenarios across variable-size directed cloud dependency graphs.
+
+| Dataset Property | Value |
 |---|---:|
 | Total scenarios | 480 |
-| Service counts | 5–100 |
-| Unique graph sizes | 96 |
+| Minimum services | 5 |
+| Maximum services | 100 |
+| Unique service counts | 96 |
+| Topology families | 5 |
 | Input features | 16 |
 | Historical window | 6 hours |
 | Defect categories | 6 |
 
-Defects include corrupted payload, high latency, request overload, service failure, stale data and resource exhaustion. Hybrid topology is excluded from training and validation.
+### Supported Network Topologies
 
-## 5. Architectural Ablation — Validation Results
+- Chain
+- Tree
+- Star
+- Random
+- Hybrid
+
+The hybrid topology is excluded from training and validation to evaluate generalization to unseen cloud architectures.
+
+### Supported Defect Categories
+
+| Defect | Description |
+|---|---|
+| Corrupted Payload | Invalid or damaged transmitted data |
+| High Latency | Excessive service response time |
+| Request Overload | Abnormally high request volume |
+| Service Failure | Service unavailability or failed operations |
+| Stale Data | Outdated data reaching dependent services |
+| Resource Exhaustion | Insufficient computing resources |
+
+The multi-label prediction framework allows multiple defect categories to be associated with a single service observation.
+
+---
+
+## Model Architecture
+
+### Graph Attention Network — GATv2
+
+GATv2 learns spatial relationships between interconnected cloud services.
+
+The attention mechanism learns the relative importance of neighboring service representations and supports dependency-aware defect prediction.
+
+### Gated Recurrent Unit — GRU
+
+The GRU processes historical service representations to identify temporal patterns associated with operational defects and future cascading impacts.
+
+### Multi-Task Prediction
+
+The framework supports two prediction tasks:
+
+1. Current multi-label defect detection.
+2. Future multi-label cascade prediction.
+
+The architecture supports variable-size service graphs without requiring a separate model for every service count.
+
+---
+
+## Architectural Ablation Study
+
+Four neural network architectures were evaluated to investigate the contribution of graph-based and temporal learning.
+
+| Model | Graph Learning | Temporal Learning |
+|---|---|---|
+| MLP | No | No |
+| GRU | No | Yes |
+| GATv2 | Yes | No |
+| GATv2 + GRU | Yes | Yes |
+
+### Validation Results
 
 | Model | Parameters | Current F1 | Current AP | Future F1 | Future AP |
 |---|---:|---:|---:|---:|---:|
@@ -77,44 +159,76 @@ Defects include corrupted payload, high latency, request overload, service failu
 | GATv2 | 27,308 | 58.39% | 58.74% | 42.83% | 33.84% |
 | GATv2 + GRU | 52,268 | 60.12% | 60.82% | 42.91% | 32.77% |
 
-Graph-based models outperform graph-free models on this single-seed fixed-architecture validation benchmark. The incremental benefit of GRU over GATv2 is inconclusive. These are not independent dynamic-graph test results.
+### Ablation Findings
 
-## 6. Independent Dynamic Model Evaluation
+- Graph-based models substantially outperform graph-free models in future cascade prediction on the validation benchmark.
+- GATv2 + GRU achieves the highest current defect F1 score.
+- GATv2 + GRU achieves the highest future cascade F1 score among the compared models.
+- GATv2 alone achieves higher future average precision than GATv2 + GRU.
+- The additional contribution of GRU to future cascade prediction remains inconclusive.
 
-| Property | Value |
+These results are obtained from a single-seed, fixed-architecture validation benchmark and should not be interpreted as independent dynamic-graph test results.
+
+---
+
+## Independent Dynamic Model Evaluation
+
+The trained dynamic model was evaluated on held-out synthetic scenarios without retraining, threshold optimization, or normalization refitting.
+
+| Evaluation Property | Value |
 |---|---:|
-| Held-out scenarios | 100 |
+| Independent test scenarios | 100 |
 | Graph sequences | 3,900 |
 | Service observations | 212,706 |
 | Current positive labels | 15,400 |
 | Future positive labels | 13,548 |
-| Model parameters | 14,060 |
+| Trainable model parameters | 14,060 |
 | Mean batched forward time per graph | 0.694 ms |
 
-| Metric | Current detection | Future prediction |
+### Final Model Performance
+
+| Metric | Current Defect Detection | Future Cascade Prediction |
 |---|---:|---:|
 | Accuracy | 99.28% | 98.92% |
 | Precision | 78.99% | 50.58% |
 | Recall | 54.10% | 40.63% |
-| F1 | 63.86% | 44.50% |
-| Average precision | 66.33% | 38.46% |
-| All-negative accuracy | 98.79% | 98.94% |
+| F1 Score | 63.86% | 44.50% |
+| Average Precision | 66.33% | 38.46% |
 
-Evaluation uses frozen models without retraining, threshold optimization or normalization refitting. Accuracy alone is misleading under class imbalance; future accuracy is slightly below the all-negative baseline.
+### All-Negative Baseline Comparison
 
-## 7. Topology Evaluation
+| Task | Model Accuracy | All-Negative Accuracy |
+|---|---:|---:|
+| Current Defect Detection | 99.28% | 98.79% |
+| Future Cascade Prediction | 98.92% | 98.94% |
 
-| Topology | Scenarios | Current F1 | Future F1 | Future AP |
+Due to significant class imbalance, accuracy alone is insufficient for evaluating predictive effectiveness.
+
+The future cascade prediction accuracy is slightly below the all-negative baseline. However, the all-negative baseline cannot identify positive cascade events.
+
+Precision, recall, F1 score, and average precision provide more informative measurements of predictive performance.
+
+---
+
+## Topology-Wise Evaluation
+
+| Topology | Test Scenarios | Current F1 | Future F1 | Future AP |
 |---|---:|---:|---:|---:|
 | Chain | 20 | 77.50% | 52.91% | 47.21% |
 | Tree | 20 | 76.89% | 53.66% | 47.71% |
 | Star | 20 | 74.70% | 38.12% | 45.92% |
 | Random | 20 | 66.21% | 44.09% | 38.34% |
-| Hybrid (unseen) | 20 | 55.16% | 40.56% | 36.70% |
+| Hybrid (Unseen) | 20 | 55.16% | 40.56% | 36.70% |
 
-## 8. Scalability
+The framework demonstrates the ability to process different dependency structures within the synthetic evaluation environment.
 
-| Services | Scenarios | Current F1 | Future F1 | Forward time / graph |
+The hybrid topology results provide preliminary evidence of generalization to an architecture family excluded from training and validation.
+
+---
+
+## Scalability Analysis
+
+| Service Count | Scenarios | Current F1 | Future F1 | Forward Time / Graph |
 |---|---:|---:|---:|---:|
 | 5–10 | 6 | 59.20% | 32.14% | 0.3168 ms |
 | 11–20 | 8 | 46.51% | 34.21% | 0.2946 ms |
@@ -122,30 +236,48 @@ Evaluation uses frozen models without retraining, threshold optimization or norm
 | 51–75 | 31 | 60.27% | 42.16% | 0.7757 ms |
 | 76–100 | 24 | 62.34% | 41.43% | 1.0102 ms |
 
-Times exclude preprocessing and deployment overhead.
+The framework supports variable-size graphs without requiring a separate model architecture for each service count.
 
-## 9. Generalization
+Reported execution times represent average batched model forward time on CPU and exclude preprocessing, network communication, and deployment overhead.
 
-| Group | Scenarios | Current F1 | Future F1 | Future AP |
-|---|---:|---:|---:|---:|
-| Unseen topology | 20 | 55.16% | 40.56% | 36.70% |
-| Unseen service counts | 4 | 72.31% | 41.49% | 51.83% |
+Scalability beyond 100 services has not been evaluated.
 
-## 10. Research Contributions and Limitations
+---
 
-The contribution is the integration and evaluation of variable-size graph modeling, spatial-temporal prediction, architectural ablation and generalization benchmarking. It is not a claim of worldwide novelty.
+## Unseen Architecture Generalization
 
-- Synthetic telemetry only; real-world validation is pending.
-- Single-seed validation ablation; independent ablation testing remains future work.
-- Rare-event prediction and unseen-size sample coverage remain limited.
-- Scalability beyond 100 services is untested.
-- Dashboard colors represent ground truth, not live predictions. Multi-series charts should be interpreted individually, not as summed scores.
-- Future work includes real telemetry, additional baselines, live inference and larger architectures.
+| Metric | Unseen Topology | Unseen Service Counts |
+|---|---:|---:|
+| Test scenarios | 20 | 4 |
+| Current F1 | 55.16% | 72.31% |
+| Future F1 | 40.56% | 41.49% |
+| Future AP | 36.70% | 51.83% |
 
-## CloudGraph AI V4.3 — Dashboard Screenshots
+These results demonstrate preliminary generalization within the synthetic benchmark without model retraining.
+
+The unseen service count evaluation contains only four scenarios and requires further validation.
+
+---
+
+## Research Contributions
+
+- Variable-size cloud dependency graph modeling.
+- Support for 96 distinct service counts.
+- Multi-topology synthetic fault propagation.
+- Spatial-temporal defect and cascade prediction.
+- Architectural ablation against graph-free models.
+- Independent unseen-topology evaluation.
+- Unseen service count evaluation.
+- Computational scalability benchmarking.
+- Interactive cloud intelligence visualization.
+
+The research contribution is the integration and evaluation of these capabilities rather than a claim that individual techniques are entirely new.
+
+---
+
+## Dashboard Screenshots
 
 ### 1. Dynamic Cloud Intelligence
-
 
 ![Cloud Intelligence](screenshots_v43/cloud_graph_ai_V4.3.png)
 
@@ -163,8 +295,7 @@ The contribution is the integration and evaluation of variable-size graph modeli
 
 ![Service Status](screenshots_v43/dependancy_pt2.png)
 
-Note: Graph colors represent synthetic ground-truth labels,
-not live model predictions.
+Note: Graph colors represent synthetic ground-truth labels rather than live model predictions.
 
 ### 4. Multiple Topology Evaluation
 
@@ -192,7 +323,7 @@ V3.0 represents the original cloud cost intelligence framework.
 
 It integrates anomaly detection, graph-based cascade prediction, root cause identification, fault timing estimation, cost forecasting, and preventive action simulation.
 
-![Cloud Intelligence](screenshots/cloud_intelligence.png)
+These capabilities are preserved as a separate implementation and have not all been integrated into the latest dynamic graph framework.
 
 ---
 
@@ -384,46 +515,6 @@ The estimated savings are hypothetical and depend on assumed recovery effectiven
 
 ---
 
-## V3.0 Dashboard Screenshots
-
-### Cloud Intelligence
-
-![Cloud Intelligence](screenshots/cloud_intelligence.png)
-
-### Predictive Alerts
-
-![Predictive Alerts](screenshots/predictive_alerts.png)
-
-### Cost Forecasting
-
-![Cost Forecasting](screenshots/cost_forecasting.png)
-
-### Individual Service Forecast
-
-![Individual Service Forecast](screenshots/individual_foecast.png)
-
-### Preventive Action Simulator
-
-![Preventive Action Simulator](screenshots/preventive_action_simulator.png)
-
-### Recovery Sensitivity Analysis
-
-![Recovery Sensitivity Analysis](screenshots/recovery_sensitive.png)
-
-### Model Evaluation
-
-![Model Evaluation](screenshots/model_evaluation.png)
-
-### Root Cause and Cascade Analysis
-
-![Root Cause and Cascade Analysis](screenshots/root%26cascade.png)
-
-### Model Evolution Graphs
-
-![Evolution Graphs](screenshots/evolution_graphs.png)
-
----
-
 ## Technology Stack
 
 | Technology | Purpose |
@@ -446,14 +537,26 @@ The estimated savings are hypothetical and depend on assumed recovery effectiven
 
 ---
 
-## Principal Repository Files
+## Repository Structure
 
 ```text
 CloudGraphAI/
-├── data/v43/dynamic/
-├── experiments/v43/
+│
+├── data/
+│   └── v43/
+│       └── dynamic/
+│           ├── train/
+│           ├── validation/
+│           └── test/
+│
+├── experiments/
+│   └── v43/
+│       ├── ablation/
+│       ├── dynamic/
+│       └── dynamic_test/
+│
 ├── screenshots_v43/
-├── screenshots/
+│
 ├── app_v43.py
 ├── generate_dynamic_dataset_v43.py
 ├── train_ablation_v43.py
@@ -461,39 +564,158 @@ CloudGraphAI/
 ├── evaluate_dynamic_v43.py
 ├── app_v3.py
 ├── requirements.txt
+├── .gitignore
+├── .gitattributes
 └── README.md
 ```
 
-Historical implementation files are retained for reproducibility.
+The structure highlights the principal implementation files. Historical implementation files, datasets, and experimental outputs are retained for reproducibility.
 
-## Installation and Dashboard Launch
+---
 
-Requires Python 3.10, Git and Git LFS.
+## Installation
+
+### Prerequisites
+
+- Python 3.10
+- Git
+- Git LFS
+
+### Step 1: Clone the Repository
 
 ```powershell
 git lfs install
 git clone https://github.com/niranjanamarapu/CloudGraphAI.git
 cd CloudGraphAI
 git lfs pull
+```
+
+### Step 2: Create a Virtual Environment
+
+```powershell
 python -m venv venv
+```
+
+### Step 3: Install Dependencies
+
+```powershell
 .\venv\Scripts\python.exe -m pip install -r requirements.txt
 ```
 
-Launch the latest dashboard:
+### Step 4: Launch the Latest Dashboard
 
 ```powershell
 .\venv\Scripts\python.exe -m streamlit run app_v43.py --server.port 8504
 ```
 
-Open http://localhost:8504.
+Open:
 
-Launch the original dashboard:
+http://localhost:8504
+
+### Step 5: Launch the Original Cost Intelligence Dashboard
 
 ```powershell
 .\venv\Scripts\python.exe -m streamlit run app_v3.py --server.port 8501
 ```
 
-Open http://localhost:8501. Both dashboards use saved synthetic outputs. No paid cloud service is required. A clean-clone installation has not been verified.
+Open:
+
+http://localhost:8501
+
+Both dashboards use saved synthetic evaluation outputs.
+
+No paid cloud service or external paid API is required.
+
+A clean-clone installation has not been independently verified.
+
+---
+
+## Research Integrity
+
+- Training, validation, and testing scenarios are separated.
+- Model selection uses validation data.
+- Held-out test data is not used for model optimization.
+- Trained model checkpoints are preserved during independent evaluation.
+- Test-based threshold optimization is not performed.
+- Normalization parameters are not refitted using test data.
+- Baseline comparisons are included where applicable.
+- Validation and independent test results are reported separately.
+- Class imbalance and experimental limitations are explicitly acknowledged.
+
+---
+
+## Limitations
+
+- The framework is evaluated using synthetic cloud telemetry.
+- Real-world production infrastructure validation is pending.
+- Future cascade prediction is affected by significant class imbalance.
+- Architectural ablation uses a single random seed.
+- Independent testing of all ablation models remains future work.
+- The additional contribution of GRU over GATv2 remains inconclusive.
+- Unseen service count evaluation contains only four scenarios.
+- Scalability beyond 100 services has not been established.
+- Dashboard graph colors represent synthetic ground-truth labels.
+- Dashboard multi-series charts should be interpreted individually rather than as summed scores.
+- The dashboard displays saved evaluation outputs rather than live cloud inference.
+- Financial savings are simulated rather than measured.
+- The framework is a research prototype and is not production-ready.
+
+---
+
+## Future Scope
+
+- Integration with real-world cloud monitoring platforms.
+- Real-time cloud dependency graph construction.
+- Live graph inference and defect detection.
+- Improved rare-event cascade prediction.
+- Additional classical machine learning baselines.
+- Multi-seed independent ablation experiments.
+- Larger and more complex cloud architectures.
+- Integration of cost forecasting with dynamic cloud architectures.
+- Joint operational reliability and financial impact analysis.
+- Production-level scalability and performance testing.
+- Evaluation using real distributed-system telemetry.
+
+---
+
+## Project Status
+
+| Component | Status |
+|---|---|
+| Synthetic dataset generation | Completed |
+| Variable-size dependency graphs | Completed |
+| Multiple topology generation | Completed |
+| Graph attention learning | Completed |
+| Temporal learning | Completed |
+| Multi-label defect detection | Completed |
+| Future cascade prediction | Completed |
+| Architectural ablation study | Completed |
+| Independent dynamic model evaluation | Completed |
+| Topology-wise evaluation | Completed |
+| Scalability analysis | Completed |
+| Unseen architecture evaluation | Completed |
+| Interactive Streamlit dashboard | Completed |
+| Original cost intelligence framework | Preserved |
+| Real-world cloud validation | Future Work |
+| Production deployment | Future Work |
+
+---
+
+## Conclusion
+
+CloudGraph AI demonstrates the potential of combining graph-based deep learning and temporal intelligence for proactive cloud reliability research.
+
+The dynamic framework supports variable-size cloud dependency graphs containing between 5 and 100 services across five different topology families.
+
+Independent synthetic evaluation includes 100 held-out scenarios, 3,900 graph sequences, and 212,706 service observations.
+
+The architectural ablation study demonstrates the importance of graph-based learning for future cascade prediction within the evaluated validation benchmark.
+
+The framework achieves a current defect detection F1 score of 63.86% and a future cascade prediction F1 score of 44.50% on the independent dynamic test dataset.
+
+The original cost intelligence implementation additionally demonstrates the potential financial benefits of dependency-aware cloud cost forecasting and simulated preventive intervention.
+
+Together, these implementations provide a research foundation for predictive cloud reliability, dynamic dependency intelligence, operational risk analysis, and cloud cost optimization.
 
 ---
 
@@ -507,3 +729,4 @@ Repository: https://github.com/niranjanamarapu/CloudGraphAI
 
 ---
 
+CloudGraph AI | Graph Neural Networks | GATv2 | GRU | Machine Learning | Cloud Intelligence | AIOps | DataOps | FinOps | Predictive Analytics
