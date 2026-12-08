@@ -12,7 +12,6 @@ from custom_inference import load_model, predict_scenario
 
 st.set_page_config(
     page_title="CloudGraph AI V4.3",
-    page_icon="☁️",
     layout="wide"
 )
 
