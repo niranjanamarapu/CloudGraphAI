@@ -439,64 +439,6 @@ The research contribution is the integration and evaluation of these capabilitie
 
 ---
 
-## Interactive Dashboard
-
-CloudGraph AI provides an interactive Streamlit dashboard containing seven analytical sections.
-
-### 1. Dynamic Cloud Intelligence
-
-Provides an overview of the dynamic cloud dataset, independent evaluation results, model architecture, and research contributions.
-
-![Cloud Intelligence](screenshots_v43/cloud_graph_ai_V4.3.png)
-
-### 2. GNN Ablation Study
-
-Compares graph-free, graph-based, and spatial-temporal neural network architectures.
-
-![GNN Analysis](screenshots_v43/gnn_analysis_pt1.png)
-
-![Model Complexity](screenshots_v43/gnn_ablation_pt2.png)
-
-### 3. Dynamic Dependency Graph
-
-Visualizes variable-size cloud dependency graphs, service relationships, and synthetic defect conditions.
-
-![Graph Configuration](screenshots_v43/dependancy_pt1.png)
-
-![Dynamic Dependency Graph](screenshots_v43/dependancy_graph.png)
-
-![Service Status](screenshots_v43/dependancy_pt2.png)
-
-Graph colors represent synthetic ground-truth labels rather than live model predictions.
-
-### 4. Multiple Topology Evaluation
-
-Displays model performance across chain, tree, star, random, and hybrid network architectures.
-
-![Topology Analysis](screenshots_v43/topology_analysis.png)
-
-### 5. Scalability Analysis
-
-Displays predictive performance and computational forward time across different service count ranges.
-
-![Scalability Analysis](screenshots_v43/scalability_analysis_pt1.png)
-
-### 6. Unseen Architecture Generalization
-
-Displays evaluation results for previously unseen topology families and service counts.
-
-![Generalization](screenshots_v43/generalization.png)
-
-### 7. Independent Model Performance
-
-Displays independent test performance, classification metrics, and baseline comparisons.
-
-![Model Performance](screenshots_v43/model_perfomance.png)
-
-The dashboard visualizes saved synthetic evaluation outputs rather than performing live production cloud inference.
-
----
-
 ## Technology Stack
 
 | Technology | Purpose |
@@ -708,3 +650,5 @@ Repository: https://github.com/niranjanamarapu/CloudGraphAI
 ---
 
 CloudGraph AI | Graph Neural Networks | GATv2 | GRU | Machine Learning | Cloud Intelligence | AIOps | Predictive Analytics | Dynamic Graph Learning
+
+
