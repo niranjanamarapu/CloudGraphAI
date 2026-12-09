@@ -665,33 +665,19 @@ No model retraining is required for individual prediction requests.
 
 ## Technology Stack
 
+## Technology Stack
+
 | Technology | Purpose |
 |---|---|
-| Python | Core machine learning implementation |
-| Pandas | Data processing |
-| NumPy | Numerical computation |
-| Scikit-learn | Evaluation and preprocessing |
-| PyTorch | Deep learning |
-| PyTorch Geometric | Graph Neural Networks |
-| GATv2 | Graph attention learning |
-| GRU | Temporal sequence learning |
-| NetworkX | Graph representation and generation |
-| Matplotlib | Experimental visualization |
-| Next.js | Frontend web application |
-| React | Interactive user interface |
-| TypeScript | Frontend development |
-| Tailwind CSS | User interface styling |
-| React Flow | Interactive dependency visualization |
-| Dagre | Hierarchical graph layout |
-| Recharts | Research data visualization |
-| FastAPI | Backend model inference API |
-| Uvicorn | API server |
-| Vercel | Frontend deployment |
-| Render | Backend deployment |
-| Git | Version control |
-| Git LFS | Repository large-file management |
-| GitHub | Source code and research documentation |
-
+| Python | Machine learning and backend development |
+| Pandas & NumPy | Data processing and feature engineering |
+| Scikit-learn | Machine learning and model evaluation |
+| PyTorch & PyTorch Geometric | Deep learning and Graph Neural Networks |
+| GATv2 + GRU | Spatio-temporal defect and cascade prediction |
+| NetworkX | Cloud dependency graph modelling |
+| Next.js & TypeScript | Frontend development |
+| FastAPI | Backend API integration |
+| Vercel & Render | Application deployment |
 ---
 
 ## Repository Structure
