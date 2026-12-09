@@ -92,30 +92,18 @@ Monitoring individual services independently may fail to capture the relationshi
 CloudGraph AI investigates how graph-based deep learning and temporal intelligence can support dependency-aware defect detection and predictive cascade analysis.
 
 ---
-
 ## Key Features
 
 - Multi-label current defect detection.
 - Four-hour future cascade prediction.
-- Dynamic cloud dependency graph modeling.
-- Variable-size architectures containing 5–100 services.
-- Support for 96 distinct service counts.
-- Five different network topology families.
-- Graph attention-based dependency learning.
-- GRU-based temporal learning.
-- Multi-task prediction architecture.
-- Architectural ablation against graph-free models.
-- Independent held-out model evaluation.
-- Computational scalability analysis.
-- Unseen topology generalization.
-- Unseen service count evaluation.
-- Custom infrastructure generation.
-- On-demand trained model inference.
-- Interactive hierarchical dependency graphs.
-- Automatic dependency-aware graph layout.
-- Service-level defect and prediction score inspection.
-- Publicly deployed Next.js frontend.
-- FastAPI-based model inference backend.
+- Dynamic cloud architectures supporting 5–100 services.
+- Five distinct network topology families.
+- Spatio-temporal learning using GATv2 + GRU.
+- Multi-task prediction and on-demand inference.
+- Architectural ablation and independent model evaluation.
+- Scalability and unseen architecture generalization testing.
+- Interactive dependency graphs and service-level prediction scores.
+- Publicly deployed full-stack web application.
 
 ---
 
@@ -552,24 +540,15 @@ flowchart TD
 
 | Component | Configuration |
 |---|---|
-| Frontend | Next.js |
-| Frontend language | TypeScript |
-| User interface styling | Tailwind CSS |
+| Frontend | Next.js & TypeScript |
 | Backend | FastAPI |
-| API server | Uvicorn |
-| Model inference | PyTorch and PyTorch Geometric |
-| Graph generation | NetworkX |
-| Interactive graph visualization | React Flow |
-| Hierarchical graph layout | Dagre |
-| Research charts | Recharts |
-| Frontend hosting | Vercel |
-| Backend hosting | Render |
+| Model inference | PyTorch & PyTorch Geometric |
+| Hosting | Vercel & Render |
 | Communication | HTTPS REST API |
 | Data source | Synthetic cloud telemetry |
 | Historical window | 6 hours |
 | Prediction horizon | 4 hours |
 | Supported services | 5–100 |
-
 ### Dynamic Infrastructure Configuration
 
 Users can configure custom infrastructure scenarios using the following parameters.
@@ -643,27 +622,15 @@ https://cloudgraph-ai-api.onrender.com/predict
 
 The API returns:
 
-- Number of infrastructure services.
-- Selected network topology.
-- Number of dependency relationships.
-- Simulation seed and observation hour.
-- Prediction horizon.
-- Number of services with predicted current defects.
-- Number of services with predicted future cascades.
-- Number of services without predicted defects.
-- Service-level current defect predictions.
-- Service-level future cascade predictions.
-- Service-level model scores.
-- Infrastructure graph nodes.
-- Directed dependency edges.
+- Infrastructure configuration and dependency relationships.
+- Current defect and future cascade predictions.
+- Service-level prediction scores.
+- Healthy and affected service summaries.
+- Infrastructure graph nodes and directed edges.
 
-The backend loads existing trained model weights and normalization parameters.
-
-No model retraining is required for individual prediction requests.
-
+The backend uses pretrained model weights for on-demand inference without retraining.
 ---
 
-## Technology Stack
 
 ## Technology Stack
 
