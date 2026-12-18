@@ -924,27 +924,15 @@ The research analytics use saved experimental results, while custom infrastructu
 - The framework is a research prototype and is not production-ready.
 
 ---
-
 ## Future Scope
 
-- Integration with real-world cloud monitoring platforms.
-- Automatic dependency graph construction from live telemetry.
-- Real-time graph inference using production cloud telemetry.
-- Improved rare-event cascade prediction.
-- Improved precision and recall.
-- Additional classical machine learning baselines.
-- Multi-seed independent ablation experiments.
-- Larger and more complex cloud architectures.
-- Adaptive graph learning.
-- Explainable graph-based root cause identification.
-- Prediction score calibration.
-- Integration with cloud cost management platforms.
-- Integration of predictive payload protection.
-- Automated preventive intervention recommendations.
-- Production-level scalability and performance testing.
-- Production-grade API security and access management.
-- Evaluation using real distributed-system telemetry.
-
+- Real-time cloud telemetry integration and automatic dependency graph construction.
+- Improved cascade prediction, precision, recall, and score calibration.
+- Additional ML baselines and multi-seed ablation studies.
+- Adaptive graph learning for larger cloud architectures.
+- Explainable root cause identification and automated preventive recommendations.
+- Integration of cloud cost management and predictive payload protection.
+- Production-grade security, scalability, and performance validation.
 ---
 
 ## Conclusion
