@@ -886,42 +886,24 @@ The research analytics use saved experimental results, while custom infrastructu
 
 ## Research Integrity
 
-- Training, validation, and testing scenarios are separated.
-- Model selection uses validation data.
-- Held-out test data is not used for model optimization.
-- Trained model checkpoints are preserved during independent evaluation.
-- Test-based threshold optimization is not performed.
-- Normalization parameters are not refitted using test data.
-- Validation and independent test results are reported separately.
-- Baseline comparisons are included where applicable.
-- Class imbalance is explicitly acknowledged.
-- Experimental limitations are clearly documented.
-- Synthetic evaluation is distinguished from real-world validation.
-- Deployment inference uses existing trained model weights.
-- Interactive prediction results are distinguished from saved experimental evaluation results.
-- Computational model forward time is distinguished from end-to-end application response time.
+- Separate training, validation, and independent test scenarios.
+- Model selection and threshold optimization using validation data only.
+- Frozen model weights and normalization parameters during independent testing.
+- Transparent reporting of baseline comparisons, class imbalance, and experimental limitations.
+- Clear distinction between synthetic evaluation, real-world validation, and deployment predictions.
+- Separate reporting of computational inference time and end-to-end response time.
 
 ---
 
 ## Limitations
 
-- The framework is evaluated using synthetic cloud telemetry.
-- Real-world production infrastructure validation is pending.
-- Future cascade prediction is affected by significant class imbalance.
-- Future cascade recall remains limited.
-- Architectural ablation uses a single random seed.
-- Independent testing of all ablation models remains future work.
-- The additional contribution of GRU over GATv2 remains inconclusive.
-- Unseen service count evaluation contains only four scenarios.
-- Scalability beyond 100 services has not been established.
-- Interactive dependency graph predictions are based on synthetic telemetry rather than live production cloud data.
+- Synthetic telemetry-based evaluation; real-world validation remains pending.
+- Class imbalance and limited future cascade recall.
+- Single-seed ablation experiments, incomplete independent testing, and inconclusive GRU contribution.
+- Limited unseen service-count evaluation and unverified scalability beyond 100 services.
 - Model prediction scores are not calibrated probabilities.
-- Multi-series research charts should not be interpreted as summed performance scores.
-- Reported computational times exclude end-to-end deployment overhead.
-- Free-tier backend hosting may introduce cold-start delays and resource limitations.
-- Maximum-size inference performance on the publicly hosted backend requires further verification.
-- The public inference API is intended for research demonstration and has not undergone production-level security or load testing.
-- The framework is a research prototype and is not production-ready.
+- Free-tier hosting constraints and unverified maximum-size deployment performance.
+- Research prototype without production-level security, load testing, or operational validation.
 
 ---
 ## Future Scope
