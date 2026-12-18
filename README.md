@@ -917,23 +917,15 @@ The research analytics use saved experimental results, while custom infrastructu
 - Production-grade security, scalability, and performance validation.
 ---
 
-## Conclusion
+## Conclusion## Conclusion
 
-CloudGraph AI demonstrates the potential of combining graph-based deep learning and temporal intelligence for proactive cloud reliability research.
+CloudGraph AI combines graph-based deep learning and temporal intelligence for proactive cloud reliability, supporting 5–100 services across five network topology families.
 
-The framework supports variable-size cloud dependency graphs containing between 5 and 100 services across five different topology families.
+Independent synthetic evaluation across 100 held-out scenarios, 3,900 graph sequences, and 212,706 service observations achieved F1 scores of 63.86% for current defect detection and 44.50% for future cascade prediction.
 
-Independent synthetic evaluation includes 100 held-out scenarios, 3,900 graph sequences, and 212,706 service observations.
+Architectural ablation highlights the contribution of graph-based learning, while scalability and unseen-architecture evaluations provide preliminary evidence of generalization.
 
-The architectural ablation study demonstrates the importance of graph-based learning for future cascade prediction within the evaluated validation benchmark.
-
-The framework achieves a current defect detection F1 score of 63.86% and a future cascade prediction F1 score of 44.50% on the independent dynamic test dataset.
-
-The scalability and unseen-architecture evaluations provide preliminary evidence of the framework's ability to process heterogeneous cloud dependency structures.
-
-The publicly deployed Next.js and FastAPI application extends the research framework into an interactive platform capable of custom infrastructure generation, trained model inference, and dependency-aware prediction visualization.
-
-CloudGraph AI provides a research foundation for predictive cloud reliability, dynamic dependency intelligence, operational defect detection, and future cascade analysis.
+The publicly deployed Next.js and FastAPI application enables custom infrastructure generation, on-demand model inference, and interactive dependency visualization, establishing a research foundation for predictive cloud reliability.
 
 ---
 
